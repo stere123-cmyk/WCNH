@@ -1,5 +1,7 @@
 ServerEvents.recipes(event => {
+
   event.remove({output:'data_energistics:data_mimetic_field'})
+  
   event.custom({
     type: 'data_energistics:data_reassembler',
     item_inputs: [
