@@ -1,8 +1,0 @@
-# 排除所有文件
-*
-
-# 但要追踪这些文件夹
-!.gitignore
-!/kubejs/
-!/ftb_quests/
-!/config/
