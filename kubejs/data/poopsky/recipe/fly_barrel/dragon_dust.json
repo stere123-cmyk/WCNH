@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
+    }
+  ],
+  "type": "poopsky:fly_barrel",
+  "fly_type": "dragon_dust",
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:draconium_dust"
+  }
+}

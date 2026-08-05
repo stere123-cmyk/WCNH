@@ -1,0 +1,64 @@
+{
+	version: 12
+	default_reward_team: false
+	detect_gamestage: true
+	emergency_items_cooldown: 300
+	emergency_items: []
+	interrupt_progress: true
+	hardcore_penalty: {
+		enabled: false
+		lives: 3
+	}
+	claim_time: 300
+	auto_claim_rewards: "disabled"
+	hide_team_reward: false
+	hide_reward_toast: false
+	grid_scale: 1.0
+	bq_ore: "minecraft:coal_ore"
+	icon_detect: "default"
+	lock_detect: "default"
+	delay: 0
+
+	chapters = [
+		{
+			id: "welcome"
+			order: 0
+			title: "§6§l欢迎来到通用厕所"
+			description: ["欢迎冒险家！", "本整合包包含龙之研究、poopsky、机械动力、水晶科技等mod。", " ", "在右侧可以找到龙尘苍蝇相关的任务线。"]
+			subtitle: ["开始你的冒险"]
+			icon: "minecraft:beacon"
+			default_quest_shape: "hexagon"
+			default_hide_dependency_lines: false
+			quests: [
+				{
+					id: "welcome_1"
+					title: "欢迎"
+					description: ["欢迎来到通用厕所整合包！", " ", "本整合包包含以下主要内容：", "• 龙之研究 (Draconic Evolution)", "• 通用厕所 (poopsky)", "• 机械动力 (Create)", "• 水晶科技 (AE2系列)", "• 大量科技与魔法mod", " ", "点击右侧章节开始任务线。"]
+					icon: "minecraft:grass_block"
+					x: 0.0d
+					y: 0.0d
+					shape: "hexagon"
+					size: 1.5d
+					type: "advancement"
+					rewards: []
+					tasks: []
+					optional: []
+				},
+				{
+					id: "welcome_2"
+					title: "龙尘苍蝇任务线"
+					description: ["在右侧可以找到龙尘苍蝇相关的任务。", " ", "龙尘苍蝇可以产出：", "• 龙尘 (Draconium Dust)", "• 觉醒龙尘 (Awakened Draconium Dust)", " ", "完成所有任务，解锁完整的龙尘苍蝇生产链！"]
+					icon: "draconicevolution:draconium_dust"
+					x: 0.0d
+					y: 2.5d
+					shape: "diamond"
+					size: 1.0d
+					type: "advancement"
+					rewards: []
+					tasks: []
+					optional: []
+				}
+			]
+		}
+	]
+}
