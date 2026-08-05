@@ -1,0 +1,53 @@
+#合成系统完成配方时发送原版合成事件（ItemCraftedEvent）。
+#可能引入额外的事件/监听器开销；安装 Balm 等模组时可能会有较明显影响。
+postCraftingEvent = false
+#Enable ECO infinite storage on the storage controller.
+#Requires 64 infinite components and 16 L9 storage matrices; disabling it blocks new infinite migrations.
+#Existing infinite storage domain files are preserved and are not deleted by this option.
+enableInfiniteStorage = false
+#Number of pattern pages exposed by one ECO smart pattern bus.
+#Each page stores 63 encoded patterns.
+# Default: 1
+# Range: 1 ~ 8
+craftingPatternBusPages = 1
+
+#多方块结构尺寸限制。
+[structure]
+	#合成系统多方块结构允许的最大长度（以方块计）。
+	#更高的值允许更长的扩展，但可能增加结构检查开销。
+	# Default: 15
+	# Range: > 5
+	craftingSystemMaxLength = 15
+	#运算系统多方块结构允许的最大长度（以方块计）。
+	#更高的值允许更长的扩展，但可能增加结构检查开销。
+	# Default: 15
+	# Range: > 5
+	computationSystemMaxLength = 15
+	#存储系统多方块结构允许的最大长度（以方块计）。
+	#更高的值允许更长的扩展，但可能增加结构检查开销。
+	# Default: 15
+	# Range: > 4
+	storageSystemMaxLength = 15
+
+#ECO AE2 快速路径缓存与批量合成选项。
+#如果整合包遇到配方兼容问题，可以关闭或调低这些值。
+[fastPath]
+	#启用 ECO AE2 快速路径批量合成缓存。
+	#可大幅减少重复 pattern 执行开销；如遇到特定整合包配方兼容问题，可关闭此选项回退到慢速路径。
+	#启用原版合成事件 postCraftingEvent 时，FastPath 会自动禁用以保留事件语义。
+	ecoAe2FastPathEnabled = true
+	#定期向日志输出 ECO 快速路径缓存统计信息。
+	debugEcoFastPath = false
+	#每个 CPU 每 tick 最多尝试推送的普通合成 pattern 数量。
+	#实际值仍会受可用协处理器数量限制。
+	# Default: 2147483647
+	# Range: > 1
+	ecoCpuPushTickLimit = 2147483647
+	#每个 CPU 每 tick 最多通过快速路径批量推送的合成次数。
+	# Default: 256
+	# Range: 1 ~ 65536
+	ecoBatchFastPathTickLimit = 256
+	#每个 ECO 快速路径缓存最多保留的配方条目数量。
+	# Default: 512
+	# Range: 16 ~ 16384
+	ecoFastPathCacheSize = 512

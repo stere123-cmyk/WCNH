@@ -1,0 +1,17 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"data_energistics:data_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"data_energistics:budding_data_crystal_0"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"poopsky:spall_pickaxe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:flint"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"poopsky:spall"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"poopsky:poop_wood"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"poopsky:poop_log"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"poopsky:poop"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"poopsky:poop_piece"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:crafting_table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"poopsky:poop_sapling"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"poopsky:poop_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"poopsky:spall_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
