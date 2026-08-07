@@ -1,0 +1,226 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "shop_chapter"
+	group: ""
+	id: "shop_chapter"
+	order_index: 8
+	quest_links: [ ]
+	title: "通用商店"
+	icon: "poopsky:exchange_machine"
+	description: [
+		"多币种代币体系（代币不互通）",
+		"基础币/科技币/龙币 各管各的兑换",
+		"采购任务：提交币 → 换物资"
+	]
+	quests: [
+		{
+			id: "SH001"
+			title: "基础币"
+			x: 0.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"基础币：第1~2章任务随机奖励",
+				" ",
+				"获取方式：",
+				"• 完成 poopsky基础 / 苍蝇大全 章节任务",
+				"• 合成：8金粒 + 1绿宝石 → 1基础币",
+				" ",
+				"用途：通用商店兑换基础物资"
+			]
+			tasks: [{
+				id: "SHT001"
+				type: "item"
+				item: { count: 1, id: "poopsky:coin_basic" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rSH0011", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rSH0012", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rSH0013", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rSH0014", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "SH002"
+			title: "科技币"
+			x: 2.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"科技币：第3~6章 + 粪化科技任务随机奖励",
+				" ",
+				"获取方式：",
+				"• 完成农业线/流体/村民/龙果/粪化科技任务",
+				"• 向上合成：8基础币 + 1下界合金碎片 → 1科技币",
+				" ",
+				"用途：通用商店兑换中高级物资"
+			]
+			tasks: [{
+				id: "SHT002"
+				type: "item"
+				item: { count: 1, id: "poopsky:coin_tech" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rSH0021", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rSH0022", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rSH0023", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rSH0024", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "SH003"
+			title: "龙币"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"龙币：龙之研究终点的专属货币！",
+				" ",
+				"获取方式：",
+				"• 完成「龙尘苍蝇」「觉醒龙苍蝇」任务",
+				"• 向上合成：8科技币 + 1龙尘 → 1龙币",
+				" ",
+				"用途：通用商店兑换龙之研究物品",
+				"攒再多基础币也换不了龙物！"
+			]
+			tasks: [{
+				id: "SHT003"
+				type: "item"
+				item: { count: 1, id: "poopsky:coin_dragon" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rSH0031", type: "item", item: "poopsky:coin_dragon", count: 1 },
+				{ id: "rSH0032", type: "item", item: "poopsky:coin_dragon", count: 2 },
+				{ id: "rSH0033", type: "item", item: "poopsky:coin_dragon", count: 3 },
+				{ id: "rSH0034", type: "item", item: "poopsky:coin_dragon", count: 5 }
+			]
+		},
+		{
+			id: "SH010"
+			title: "通用商店"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"通用商店(CustomMachinery机器)：",
+				"投入对应币种，交换物品！(按币种收费)",
+				" ",
+				"基础币可兑换：",
+				"• 1币: 铁锭×4/金锭×4/绿宝石×4/荧石粉×16/红石×16/粪块×16",
+				"• 2币: 钻石/末影珍珠×2",
+				" ",
+				"科技币可兑换：",
+				"• 1币: 空白卡",
+				"• 2币: 下界合金碎片/苍蝇卡/钻石粪便块",
+				" ",
+				"龙币可兑换：",
+				"• 2币: 龙尘×4",
+				"• 4币: 觉醒龙尘",
+				"• 6币: 龙尘苍蝇",
+				"• 12币: 觉醒龙苍蝇",
+				" ",
+				"⚠ 代币不互通：龙物只能花龙币！",
+				"配方会显示在JEI中。"
+			]
+			tasks: [{
+				id: "SHT010"
+				type: "item"
+				item: { count: 1, id: "poopsky:exchange_machine" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rSH0101", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rSH0102", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rSH0103", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rSH0104", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "SH100"
+			title: "采购·基础物资"
+			x: 0.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"用基础币购买基础物资！",
+				" ",
+				"提交：1 枚基础币（消耗）",
+				"获得：铁锭×4",
+				" ",
+				"对应商店配方：1基础币 → 铁锭×4。",
+				"也可直接去通用商店兑换。"
+			]
+			tasks: [{
+				id: "SHT100"
+				type: "item"
+				item: { count: 1, id: "poopsky:coin_basic" }
+				consume_items: true
+			}]
+			rewards: [
+				{ id: "rSH1001", type: "item", item: "minecraft:iron_ingot", count: 4 }
+			]
+		},
+		{
+			id: "SH101"
+			title: "采购·中高级物资"
+			x: 2.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"用科技币购买高级货！",
+				" ",
+				"提交：2 枚科技币（消耗）",
+				"获得：下界合金碎片×1",
+				" ",
+				"对应商店配方：2科技币 → 下界合金碎片。",
+				"也可直接去通用商店兑换。"
+			]
+			tasks: [{
+				id: "SHT101"
+				type: "item"
+				item: { count: 2, id: "poopsky:coin_tech" }
+				consume_items: true
+			}]
+			rewards: [
+				{ id: "rSH1011", type: "item", item: "minecraft:netherite_scrap", count: 1 }
+			]
+		},
+		{
+			id: "SH102"
+			title: "采购·龙之研究"
+			x: 4.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"龙币专场的最高消费！",
+				" ",
+				"提交：6 枚龙币（消耗）",
+				"获得：龙尘苍蝇×1",
+				" ",
+				"龙币只能从「龙尘苍蝇」「觉醒龙苍蝇」任务获得，",
+				"攒基础币永远换不到龙物！",
+				"对应商店配方：6龙币 → 龙尘苍蝇。"
+			]
+			tasks: [{
+				id: "SHT102"
+				type: "item"
+				item: { count: 6, id: "poopsky:coin_dragon" }
+				consume_items: true
+			}]
+			rewards: [
+				{ id: "rSH1021", type: "item", item: "poopsky:fly_dragon_dust", count: 1 }
+			]
+		}
+	]
+}

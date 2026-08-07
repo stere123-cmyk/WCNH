@@ -1,8 +1,0 @@
-[
-  {"version":2},
-  {"ingredient":{"id":"poopsky:poop_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"poopsky:spall_pickaxe","components":{"minecraft:enchantments":{"levels":{"minecraft:fortune":1}}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"poopsky:spall_sword","components":{"minecraft:enchantments":{"levels":{"minecraft:looting":1}}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"poopsky:spall_hoe","components":{"minecraft:enchantments":{"levels":{"minecraft:unbreaking":1}}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"poopsky:spall_axe","components":{"minecraft:enchantments":{"levels":{"minecraft:silk_touch":1}}}},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

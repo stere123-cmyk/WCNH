@@ -1,0 +1,1112 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "fly_system"
+	group: ""
+	id: "fly_system"
+	order_index: 2
+	quest_links: [ ]
+	title: "苍蝇大全"
+	icon: "poopsky:fly"
+	description: [
+		"34种苍蝇的获取方式全解",
+		"基础8种靠捕获/击杀，其余靠繁育箱杂交"
+	]
+	quests: [
+		{
+			id: "F001"
+			title: "获得蛔虫"
+			x: 0.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"蛔虫是苍蝇系统的基础材料。",
+				" ",
+				"获取方式：",
+				"• 打粪便树叶有概率掉落",
+				"• 蛔虫藤蔓用骨粉催熟后收获(像发光浆果)",
+				" ",
+				"蛔虫用途：",
+				"• 3蛔虫+木棍=捕蝇网",
+				"• 营火/熔炉烤=线",
+				"• 9个=蛔虫方块"
+			]
+			tasks: [{
+				id: "FT001"
+				type: "item"
+				item: { count: 1, id: "poopsky:roundworm" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0011", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0012", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0013", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0014", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F010"
+			dependencies: ["F001"]
+			title: "白苍蝇"
+			x: 0.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"获取：苍蝇被蛔虫方块击杀后额外掉落",
+				" ",
+				"产物：骨粉(苍蝇桶)",
+				" ",
+				"繁育：白+黑=灰、白+灰=淡灰、白+绿=黄绿",
+				"白+蓝=淡蓝、白+红=粉红、白+橙=铜"
+			]
+			tasks: [{
+				id: "FT010"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "white" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0101", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0102", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0103", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0104", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F011"
+			dependencies: ["F001"]
+			title: "绿苍蝇"
+			x: 2.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"获取：苍蝇被仙人掌击杀后额外掉落",
+				" ",
+				"产物：仙人掌(苍蝇桶)",
+				" ",
+				"繁育：绿+蓝=青、红+绿=黄、白+绿=黄绿"
+			]
+			tasks: [{
+				id: "FT011"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "green" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0111", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0112", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0113", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0114", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F012"
+			dependencies: ["F001"]
+			title: "蓝苍蝇"
+			x: 4.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"获取：苍蝇被水淹死，",
+				"或把普通苍蝇丢入装水堆粪桶(水马桶)",
+				" ",
+				"产物：青金石(苍蝇桶)",
+				" ",
+				"繁育：绿+蓝=青、白+蓝=淡蓝、红+蓝=紫"
+			]
+			tasks: [{
+				id: "FT012"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "blue" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0121", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0122", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0123", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0124", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F013"
+			dependencies: ["F001"]
+			title: "红苍蝇"
+			x: 6.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"获取：苍蝇被喂食龙息辣椒后额外掉落",
+				" ",
+				"产物：红石(苍蝇桶)",
+				" ",
+				"繁育：红+黄=橙、红+绿=黄、红+蓝=紫、红+白=粉红"
+			]
+			tasks: [{
+				id: "FT013"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "red" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0131", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0132", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0133", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0134", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F014"
+			dependencies: ["F001"]
+			title: "黑苍蝇"
+			x: 8.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"获取：苍蝇被雷电击杀，",
+				"或繁育箱：普通+铜",
+				" ",
+				"产物：凋零玫瑰(苍蝇桶)",
+				" ",
+				"繁育：白+黑=灰、黑+黄=棕、黑+荧石=天尘"
+			]
+			tasks: [{
+				id: "FT014"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "black" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0141", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0142", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0143", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0144", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F015"
+			dependencies: ["F001"]
+			title: "棕苍蝇"
+			x: 10.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"获取：苍蝇被粪便球砸死，",
+				"或繁育箱：黄+黑",
+				" ",
+				"产物：可可豆(苍蝇桶)"
+			]
+			tasks: [{
+				id: "FT015"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "brown" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0151", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0152", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0153", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0154", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F016"
+			dependencies: ["F001"]
+			title: "火龙果苍蝇"
+			x: 12.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"获取：苍蝇被喂食帝王火龙果后死亡，",
+				"或繁育箱：绿+黄",
+				" ",
+				"产物：火药(苍蝇桶)",
+				" ",
+				"繁育：火龙果+黄=荧石、火龙果+绿宝石=铀"
+			]
+			tasks: [{
+				id: "FT016"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "dragon_fruit" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0161", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0162", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0163", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0164", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F020"
+			dependencies: ["F001"]
+			title: "灰苍蝇"
+			x: 0.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：白 + 黑",
+				" ",
+				"产物：砂砾(苍蝇桶)",
+				" ",
+				"繁育：白+灰=淡灰"
+			]
+			tasks: [{
+				id: "FT020"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "gray" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0201", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0202", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0203", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0204", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F021"
+			dependencies: ["F001"]
+			title: "淡灰苍蝇"
+			x: 2.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：白 + 灰",
+				" ",
+				"产物：下界石英(苍蝇桶)",
+				" ",
+				"繁育：淡灰+铜=铁、淡灰+铁=锡"
+			]
+			tasks: [{
+				id: "FT021"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "light_gray" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0211", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0212", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0213", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0214", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F022"
+			dependencies: ["F001"]
+			title: "橙苍蝇"
+			x: 4.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：红 + 黄",
+				" ",
+				"产物：火把花(苍蝇桶)",
+				" ",
+				"繁育：白+橙=铜"
+			]
+			tasks: [{
+				id: "FT022"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "orange" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0221", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0222", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0223", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0224", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F023"
+			dependencies: ["F001"]
+			title: "黄苍蝇"
+			x: 6.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：红 + 绿",
+				" ",
+				"产物：发光浆果(苍蝇桶)",
+				" ",
+				"繁育：红+黄=橙、黄+黑=棕、火龙果+黄=荧石、绿+黄=火龙果"
+			]
+			tasks: [{
+				id: "FT023"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "yellow" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0231", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0232", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0233", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0234", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F024"
+			dependencies: ["F001"]
+			title: "黄绿苍蝇"
+			x: 8.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：白 + 绿",
+				" ",
+				"产物：海泡菜(苍蝇桶)",
+				" ",
+				"繁育：黄绿+金=绿宝石"
+			]
+			tasks: [{
+				id: "FT024"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "lime" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0241", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0242", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0243", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0244", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F025"
+			dependencies: ["F001"]
+			title: "青苍蝇"
+			x: 10.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：绿 + 蓝",
+				" ",
+				"产物：海晶碎片(苍蝇桶)",
+				" ",
+				"繁育：青+铁=锌、紫+青=末影"
+			]
+			tasks: [{
+				id: "FT025"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "cyan" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0251", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0252", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0253", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0254", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F026"
+			dependencies: ["F001"]
+			title: "淡蓝苍蝇"
+			x: 12.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：白 + 蓝",
+				" ",
+				"产物：海晶砂粒(苍蝇桶)",
+				" ",
+				"繁育：淡蓝+钻石=赛特斯石英(需AE2)"
+			]
+			tasks: [{
+				id: "FT026"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "light_blue" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0261", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0262", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0263", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0264", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F027"
+			dependencies: ["F001"]
+			title: "紫苍蝇"
+			x: 14.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：红 + 蓝",
+				" ",
+				"产物：紫水晶碎片(苍蝇桶)",
+				" ",
+				"繁育：紫+粉红=品红、紫+青=末影、紫+锇=氟石"
+			]
+			tasks: [{
+				id: "FT027"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "purple" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0271", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0272", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0273", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0274", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F028"
+			dependencies: ["F001"]
+			title: "粉红苍蝇"
+			x: 16.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：白 + 红",
+				" ",
+				"产物：粉红色花簇(苍蝇桶)",
+				" ",
+				"繁育：紫+粉红=品红"
+			]
+			tasks: [{
+				id: "FT028"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "pink" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0281", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0282", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0283", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0284", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F029"
+			dependencies: ["F001"]
+			title: "品红苍蝇"
+			x: 18.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：紫 + 粉红",
+				" ",
+				"产物：紫颂果(苍蝇桶)"
+			]
+			tasks: [{
+				id: "FT029"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "magenta" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0291", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0292", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0293", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0294", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F030"
+			dependencies: ["F001"]
+			title: "铜苍蝇"
+			x: 0.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：白 + 橙",
+				" ",
+				"产物：粗铜(苍蝇桶)",
+				" ",
+				"繁育：普通+铜=黑、淡灰+铜=铁、荧石+铜=金"
+			]
+			tasks: [{
+				id: "FT030"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "copper" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0301", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0302", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0303", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0304", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F031"
+			dependencies: ["F001"]
+			title: "铁苍蝇"
+			x: 2.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：淡灰 + 铜",
+				" ",
+				"产物：粗铁(苍蝇桶)",
+				" ",
+				"繁育：青+铁=锌、铁+锡=铅、淡灰+铁=锡"
+			]
+			tasks: [{
+				id: "FT031"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "iron" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0311", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0312", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0313", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0314", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F032"
+			dependencies: ["F001"]
+			title: "金苍蝇"
+			x: 4.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：荧石 + 铜",
+				" ",
+				"产物：粗金(苍蝇桶)",
+				" ",
+				"繁育：金+绿宝石=钻石、黄绿+金=绿宝石"
+			]
+			tasks: [{
+				id: "FT032"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "gold" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0321", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0322", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0323", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0324", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F033"
+			dependencies: ["F001"]
+			title: "绿宝石苍蝇"
+			x: 6.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：黄绿 + 金",
+				" ",
+				"产物：绿宝石(苍蝇桶)",
+				" ",
+				"繁育：绿宝石+钻石=下界合金、火龙果+绿宝石=铀(需通用机械)"
+			]
+			tasks: [{
+				id: "FT033"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "emerald" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0331", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0332", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0333", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0334", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F034"
+			dependencies: ["F001"]
+			title: "钻石苍蝇"
+			x: 8.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：金 + 绿宝石",
+				" ",
+				"产物：钻石(苍蝇桶)",
+				" ",
+				"繁育：钻石+铅=锇(需通用机械)、淡蓝+钻石=赛特斯石英(需AE2)"
+			]
+			tasks: [{
+				id: "FT034"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "diamond" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0341", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0342", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0343", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0344", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F035"
+			dependencies: ["F001"]
+			title: "下界合金苍蝇"
+			x: 10.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：绿宝石 + 钻石",
+				" ",
+				"产物：下界合金碎片(苍蝇桶)"
+			]
+			tasks: [{
+				id: "FT035"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "netherite" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0351", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0352", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0353", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0354", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F036"
+			dependencies: ["F001"]
+			title: "荧石苍蝇"
+			x: 12.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：火龙果 + 黄",
+				" ",
+				"产物：荧石粉(苍蝇桶)",
+				" ",
+				"繁育：荧石+铜=金、黑+荧石=天尘(需AE2)"
+			]
+			tasks: [{
+				id: "FT036"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "glowstone" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0361", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0362", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0363", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0364", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F037"
+			dependencies: ["F001"]
+			title: "末影苍蝇"
+			x: 14.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：紫 + 青",
+				" ",
+				"产物：末影珍珠(苍蝇桶)"
+			]
+			tasks: [{
+				id: "FT037"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "ender" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0371", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0372", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0373", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0374", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F040"
+			dependencies: ["F001"]
+			title: "锌苍蝇"
+			x: 0.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：青 + 铁",
+				" ",
+				"产物：粗锌(苍蝇桶)",
+				" ",
+				"需要机械动力(Create)模组"
+			]
+			tasks: [{
+				id: "FT040"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "zinc" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0401", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0402", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0403", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0404", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F041"
+			dependencies: ["F001"]
+			title: "赛特斯石英苍蝇"
+			x: 2.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：淡蓝 + 钻石",
+				" ",
+				"产物：赛特斯石英水晶(苍蝇桶)",
+				" ",
+				"需要AE2模组"
+			]
+			tasks: [{
+				id: "FT041"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "certus" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0411", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0412", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0413", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0414", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F042"
+			dependencies: ["F001"]
+			title: "天尘苍蝇"
+			x: 4.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：黑 + 荧石",
+				" ",
+				"产物：天尘粉(苍蝇桶)",
+				" ",
+				"需要AE2模组"
+			]
+			tasks: [{
+				id: "FT042"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "sky_dust" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0421", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0422", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0423", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0424", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F043"
+			dependencies: ["F001"]
+			title: "锡苍蝇"
+			x: 6.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：淡灰 + 铁",
+				" ",
+				"产物：粗锡(苍蝇桶)",
+				" ",
+				"需要通用机械(Mekanism)模组",
+				"繁育：铁+锡=铅"
+			]
+			tasks: [{
+				id: "FT043"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "tin" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0431", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0432", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0433", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0434", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F044"
+			dependencies: ["F001"]
+			title: "铅苍蝇"
+			x: 8.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：铁 + 锡",
+				" ",
+				"产物：粗铅(苍蝇桶)",
+				" ",
+				"需要通用机械(Mekanism)模组",
+				"繁育：钻石+铅=锇"
+			]
+			tasks: [{
+				id: "FT044"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "lead" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0441", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0442", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0443", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0444", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F045"
+			dependencies: ["F001"]
+			title: "锇苍蝇"
+			x: 10.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：钻石 + 铅",
+				" ",
+				"产物：粗锇(苍蝇桶)",
+				" ",
+				"需要通用机械(Mekanism)模组",
+				"繁育：紫+锇=氟石"
+			]
+			tasks: [{
+				id: "FT045"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "osmium" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0451", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0452", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0453", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0454", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F046"
+			dependencies: ["F001"]
+			title: "铀苍蝇"
+			x: 12.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：火龙果 + 绿宝石",
+				" ",
+				"产物：粗铀(苍蝇桶)",
+				" ",
+				"需要通用机械(Mekanism)模组"
+			]
+			tasks: [{
+				id: "FT046"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "uranium" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0461", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0462", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0463", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0464", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F047"
+			dependencies: ["F001"]
+			title: "氟石苍蝇"
+			x: 14.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱杂交：紫 + 锇",
+				" ",
+				"产物：氟石(苍蝇桶)",
+				" ",
+				"需要通用机械(Mekanism)模组"
+			]
+			tasks: [{
+				id: "FT047"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly", components: { "poopsky:fly_type": "fluorite" } }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0471", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0472", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0473", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0474", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F050"
+			dependencies: ["F001"]
+			title: "制作苍蝇桶"
+			x: 0.0d
+			y: 10.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"苍蝇桶 = 桶 + 蛆块(无序合成)",
+				" ",
+				"把苍蝇放进苍蝇桶，会持续产出对应材料！",
+				"每种苍蝇产出不同物品，见下方分组任务。"
+			]
+			tasks: [{
+				id: "FT050"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly_barrel" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0501", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0502", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0503", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0504", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F051"
+			dependencies: ["F050"]
+			title: "苍蝇桶·颜色系产物"
+			x: 2.0d
+			y: 10.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"颜色系苍蝇的桶产物：",
+				"• 普通 → 蛆种子",
+				"• 白 → 骨粉",
+				"• 绿 → 仙人掌",
+				"• 蓝 → 青金石",
+				"• 红 → 红石",
+				"• 黑 → 凋零玫瑰",
+				"• 棕 → 可可豆",
+				"• 火龙果 → 火药",
+				"• 灰 → 砂砾",
+				"• 淡灰 → 下界石英",
+				"• 橙 → 火把花",
+				"• 黄 → 发光浆果",
+				"• 黄绿 → 海泡菜",
+				"• 青 → 海晶碎片",
+				"• 淡蓝 → 海晶砂粒",
+				"• 紫 → 紫水晶碎片",
+				"• 粉红 → 粉红色花簇",
+				"• 品红 → 紫颂果",
+				" ",
+				"任意获得其中 3 种产物即可。"
+			]
+			tasks: [{
+				id: "FT051"
+				type: "item"
+				item: { count: 3, id: "minecraft:bone_meal" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0511", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0512", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0513", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0514", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F052"
+			dependencies: ["F050"]
+			title: "苍蝇桶·矿物系产物"
+			x: 4.0d
+			y: 10.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"矿物系苍蝇的桶产物：",
+				"• 铜 → 粗铜",
+				"• 铁 → 粗铁",
+				"• 金 → 粗金",
+				"• 绿宝石 → 绿宝石",
+				"• 钻石 → 钻石",
+				"• 下界合金 → 下界合金碎片",
+				"• 荧石 → 荧石粉",
+				"• 末影 → 末影珍珠",
+				" ",
+				"获得粗铜即可完成本任务。"
+			]
+			tasks: [{
+				id: "FT052"
+				type: "item"
+				item: { count: 1, id: "minecraft:raw_copper" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0521", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0522", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0523", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0524", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "F053"
+			dependencies: ["F050"]
+			title: "苍蝇桶·联动系产物"
+			x: 6.0d
+			y: 10.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"联动模组苍蝇的桶产物：",
+				"• 锌 → 粗锌(机械动力)",
+				"• 赛特斯石英 → 赛特斯石英水晶(AE2)",
+				"• 天尘 → 天尘粉(AE2)",
+				"• 锡 → 粗锡(通用机械)",
+				"• 铅 → 粗铅(通用机械)",
+				"• 锇 → 粗锇(通用机械)",
+				"• 铀 → 粗铀(通用机械)",
+				"• 氟石 → 氟石(通用机械)",
+				" ",
+				"获得任意联动产物即可完成。"
+			]
+			tasks: [{
+				id: "FT053"
+				type: "item"
+				item: { count: 1, id: "create:raw_zinc" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rF0531", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rF0532", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rF0533", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rF0534", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		}
+	]
+}

@@ -92,6 +92,9 @@
     "block_properties": false,
     "mod_name": true
   },
+  "allthemodium": {
+    "teleport_pad": true
+  },
   "extendedae": {
     "jade_chamber": true,
     "jade_wireless": true
@@ -243,12 +246,6 @@
   "mekanism_card": {
     "installed_upgrades": true
   },
-  "productivebees": {
-    "bee": true,
-    "solitary_nest": true,
-    "canvas_beehive": true,
-    "bee_attributes": true
-  },
   "modularrouters": {
     "router": true
   },
@@ -263,16 +260,8 @@
   "enderio_conduit_opt": {
     "item_conduit_info": true
   },
-  "mysticalagradditions": {
-    "infused_farmland": true
-  },
   "ifeu": {
     "machine_tile": true
-  },
-  "mysticalagriculture": {
-    "infused_farmland": true,
-    "crop": true,
-    "inferium_crop": true
   },
   "modular_machinery_reborn": {
     "machine_component_provider": true,

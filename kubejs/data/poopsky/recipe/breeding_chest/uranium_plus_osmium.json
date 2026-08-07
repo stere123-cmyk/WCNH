@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism_extras"
+    }
+  ],
+  "type": "poopsky:breeding_chest",
+  "chance": 0.1,
+  "parent1": "uranium",
+  "parent2": "osmium",
+  "result": "naquadah"
+}

@@ -1,0 +1,52 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "poopsky:digesting",
+  "ingredients": [
+    {
+      "item": "poopsky:fecalized_wet_component_r"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.5,
+      "id": "refinedstorage:basic_processor"
+    },
+    {
+      "chance": 0.5,
+      "id": "refinedstorage:improved_processor"
+    },
+    {
+      "chance": 0.5,
+      "id": "refinedstorage:advanced_processor"
+    },
+    {
+      "chance": 0.35,
+      "id": "extrastorage:neural_processor"
+    },
+    {
+      "chance": 0.4,
+      "id": "refinedstorage:raw_basic_processor"
+    },
+    {
+      "chance": 0.4,
+      "id": "refinedstorage:raw_improved_processor"
+    },
+    {
+      "chance": 0.4,
+      "id": "refinedstorage:raw_advanced_processor"
+    },
+    {
+      "chance": 0.35,
+      "id": "extrastorage:raw_neural_processor"
+    },
+    {
+      "chance": 0.45,
+      "id": "refinedstorage:processor_binding"
+    }
+  ]
+}

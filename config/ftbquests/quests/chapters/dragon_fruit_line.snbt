@@ -1,0 +1,199 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "dragon_fruit_line"
+	group: ""
+	id: "dragon_fruit_line"
+	order_index: 6
+	quest_links: [ ]
+	title: "龙果与沙砾"
+	icon: "poopsky:king_of_dragon_fruit"
+	description: [
+		"干屎块→仙人掌→龙果之王→沙砾",
+		"以及筛分沙砾/沙子的材料获取"
+	]
+	quests: [
+		{
+			id: "DF001"
+			title: "制作干屎块"
+			x: 0.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"干屎块 = 熔炉/高炉烧粪便块",
+				" ",
+				"熔炉烧200tick，高炉100tick。",
+				" ",
+				"干屎块再烧=平滑粪块。",
+				" ",
+				"干屎块是仙人掌科技线的前置。"
+			]
+			tasks: [{
+				id: "DFT001"
+				type: "item"
+				item: { count: 1, id: "poopsky:dried_poop_block" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rDF0011", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rDF0012", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rDF0013", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rDF0014", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "DF002"
+			dependencies: ["DF001"]
+			title: "获得仙人掌"
+			x: 2.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"仙人掌获取：",
+				"• 沙漠生物群系采集",
+				"• 绿苍蝇桶产物",
+				"• 干屎块放置催生",
+				" ",
+				"仙人掌是帝王火龙果的唯一来源！"
+			]
+			tasks: [{
+				id: "DFT002"
+				type: "item"
+				item: { count: 1, id: "minecraft:cactus" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rDF0021", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rDF0022", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rDF0023", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rDF0024", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "DF003"
+			dependencies: ["DF002"]
+			title: "获得帝王火龙果"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"帝王火龙果 = 筛子筛仙人掌",
+				" ",
+				"100%产出1个，50%额外1个。",
+				" ",
+				"用途：",
+				"• 喂苍蝇→火龙果苍蝇",
+				"• 9个+烈焰棒=龙息(后期)",
+				"• 火龙果苍蝇桶产物=火药"
+			]
+			tasks: [{
+				id: "DFT003"
+				type: "item"
+				item: { count: 1, id: "poopsky:king_of_dragon_fruit" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rDF0031", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rDF0032", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rDF0033", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rDF0034", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "DF004"
+			dependencies: ["DF001"]
+			title: "获得沙砾"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"沙砾获取：",
+				"• 圆石爆炸转化(拉屎爆炸/炸圆石)",
+				"• 灰苍蝇桶产物",
+				" ",
+				"沙砾再炸一次=沙子。"
+			]
+			tasks: [{
+				id: "DFT004"
+				type: "item"
+				item: { count: 1, id: "minecraft:gravel" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rDF0041", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rDF0042", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rDF0043", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rDF0044", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "DF005"
+			dependencies: ["DF004"]
+			title: "获得沙子"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"沙子获取：",
+				"• 沙砾再炸一次",
+				"• 沙漠直接挖",
+				" ",
+				"沙子是筛分铁粒/金粒/粘土的原料。"
+			]
+			tasks: [{
+				id: "DFT005"
+				type: "item"
+				item: { count: 1, id: "minecraft:sand" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rDF0051", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rDF0052", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rDF0053", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rDF0054", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "DF006"
+			dependencies: ["DF003"]
+			title: "筛分沙砾与沙子"
+			x: 0.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"用筛子筛分：",
+				" ",
+				"筛沙砾：",
+				"• 燧石 100%",
+				"• 火药 50%",
+				"• 青金石 25%",
+				"• 嗅探者蛋 1%",
+				" ",
+				"筛沙子：",
+				"• 粘土 100%",
+				"• 铁粒×4 50%",
+				"• 金粒×4 25%",
+				"• 乌龟蛋×4 1%",
+				" ",
+				"沙砾/沙子是矿物材料的重要来源！"
+			]
+			tasks: [{
+				id: "DFT006"
+				type: "checkmark"
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rDF0061", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rDF0062", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rDF0063", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rDF0064", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		}
+	]
+}

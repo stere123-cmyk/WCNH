@@ -1,0 +1,23 @@
+{
+  "type": "poopsky:sieve",
+  "input": {
+    "item": "poopsky:awakened_draconium_poop_block"
+  },
+  "outputs": [
+    {
+      "chance": 1.0,
+      "item": {
+        "count": 2,
+        "id": "draconicevolution:awakened_draconium_dust"
+      }
+    },
+    {
+      "chance": 0.5,
+      "item": {
+        "count": 1,
+        "id": "draconicevolution:awakened_draconium_dust"
+      }
+    }
+  ],
+  "processingTime": 300
+}

@@ -1,0 +1,40 @@
+{
+	"ftbquests.chapter.villager_trades": "村民交易",
+	"ftbquests.chapter.dragon_fruit": "龙果之王用途",
+	"ftbquests.chapter.fluids_and_cactus": "仙人掌与筛架",
+	"ftbquests.chapter.compooper_fluids": "液体马桶用法",
+
+	// 村民交易任务
+	"ftbquests.quest.villager_trades.v001.title": "木马桶",
+	"ftbquests.quest.villager_trades.v002.title": "召唤村民",
+	"ftbquests.quest.villager_trades.v003.title": "养粪人 poopmaker",
+	"ftbquests.quest.villager_trades.v004.title": "美食家 gastronome",
+	"ftbquests.quest.villager_trades.v005.title": "养粪人交易",
+	"ftbquests.quest.villager_trades.v006.title": "美食家交易",
+	"ftbquests.quest.villager_trades.v007.title": "村民交易完成",
+
+	// 龙果之王用途
+	"ftbquests.quest.dragon_fruit.df001.title": "获得龙果之王",
+	"ftbquests.quest.dragon_fruit.df002.title": "苍蝇繁殖",
+	"ftbquests.quest.dragon_fruit.df003.title": "苍蝇桶产出",
+	"ftbquests.quest.dragon_fruit.df004.title": "龙果之王→火药",
+	"ftbquests.quest.dragon_fruit.df005.title": "龙果之王→龙息",
+
+	// 仙人掌与筛架
+	"ftbquests.quest.fluids_and_cactus.fc001.title": "采集仙人掌",
+	"ftbquests.quest.fluids_and_cactus.fc002.title": "堆肥筛架",
+	"ftbquests.quest.fluids_and_cactus.fc003.title": "筛分仙人掌",
+	"ftbquests.quest.fluids_and_cactus.fc004.title": "龙果之王",
+
+	// 液体马桶用法
+	"ftbquests.quest.compooper_fluids.cf001.title": "水马桶 Water Compooper",
+	"ftbquests.quest.compooper_fluids.cf002.title": "普通苍蝇",
+	"ftbquests.quest.compooper_fluids.cf003.title": "蓝色苍蝇",
+	"ftbquests.quest.compooper_fluids.cf004.title": "盐硝碎片",
+	"ftbquests.quest.compooper_fluids.cf005.title": "盐硝→雪球",
+	"ftbquests.quest.compooper_fluids.cf006.title": "岩浆马桶 Lava Compooper",
+	"ftbquests.quest.compooper_fluids.cf007.title": "木棒",
+	"ftbquests.quest.compooper_fluids.cf008.title": "岩浆马桶转化",
+	"ftbquests.quest.compooper_fluids.cf009.title": "粉雪马桶 Powder Snow Compooper",
+	"ftbquests.quest.compooper_fluids.cf010.title": "粉雪马桶转化"
+}

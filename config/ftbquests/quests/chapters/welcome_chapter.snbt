@@ -1,0 +1,77 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "welcome_chapter"
+	group: ""
+	id: "welcome_chapter"
+	order_index: 0
+	quest_links: [ ]
+	title: "§6§l欢迎来到通用厕所"
+	icon: "minecraft:beacon"
+	description: [
+		"欢迎冒险家！",
+		"本整合包包含龙之研究、poopsky、机械动力、水晶科技等mod。",
+		" ",
+		"右侧章节按顺序推进，每个任务都是物品检查任务。"
+	]
+	quests: [
+		{
+			id: "W001"
+			title: "欢迎"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"欢迎来到通用厕所整合包！",
+				" ",
+				"主要章节：",
+				"• poopsky基础 —— 粪便/蛆/苍蝇入门",
+				"• 苍蝇大全 —— 34种苍蝇获取与繁育",
+				"• 粪便农业线 —— 屎树/线/筛/铁",
+				"• 堆粪桶流体 —— 水/岩浆/细雪",
+				"• 村民交易 —— 职业/辣椒/熔岩",
+				"• 龙果与沙砾 —— 干屎块/龙果之王",
+				" ",
+				"点击右侧章节开始任务线。"
+			]
+			tasks: [{
+				id: "WT001"
+				type: "checkmark"
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rW0011", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rW0012", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rW0013", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rW0014", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "W002"
+			title: "任务书说明"
+			x: 2.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			description: [
+				"每个任务都是检查任务：",
+				"获得对应的物品即可自动完成。",
+				" ",
+				"任务描述里写明了获取方式与合成配方。",
+				"遇到不清楚的东西，先看任务描述和JEI。"
+			]
+			tasks: [{
+				id: "WT002"
+				type: "checkmark"
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rW0021", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rW0022", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rW0023", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rW0024", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		}
+	]
+}

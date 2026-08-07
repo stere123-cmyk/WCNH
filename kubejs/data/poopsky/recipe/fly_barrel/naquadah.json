@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism_extras"
+    }
+  ],
+  "type": "poopsky:fly_barrel",
+  "fly_type": "naquadah",
+  "result": {
+    "count": 1,
+    "id": "mekanism_extras:raw_naquadah"
+  }
+}

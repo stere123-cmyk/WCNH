@@ -1,8 +1,28 @@
 # 排除所有文件
 *
 
-# 但要追踪这些文件夹
+# 白名单：只推送以下目录（含全部子文件）
 !.gitignore
 !/kubejs/
+!/kubejs/**
 !/ftb_quests/
+!/ftb_quests/**
+!/recipes_output/
+!/recipes_output/**
+!/scripts/
+!/scripts/**
+!/tools/
+!/tools/**
 !/config/
+!/config/**
+
+# config 内排除：运行期生成的噪音文件（本地每次启动都会变）
+/config/CSC/Log/**
+/config/CSC/Data/**
+/config/jei/world/**
+/config/euphoria_patcher/.data.json
+/config/sodium-fingerprint.json
+# config 内排除：自动备份文件
+/config/**/*.bak
+# config 内排除：含密码字段的本地文件
+/config/resourceful-config-web.json

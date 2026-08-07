@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "data_energistics"
+    }
+  ],
+  "type": "poopsky:fly_barrel",
+  "fly_type": "data_dust",
+  "result": {
+    "count": 1,
+    "id": "data_energistics:data_dust"
+  }
+}

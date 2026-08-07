@@ -1,0 +1,23 @@
+{
+  "type": "poopsky:sieve",
+  "input": {
+    "item": "poopsky:emerald_poop_block"
+  },
+  "outputs": [
+    {
+      "chance": 1.0,
+      "item": {
+        "count": 2,
+        "id": "minecraft:emerald"
+      }
+    },
+    {
+      "chance": 0.5,
+      "item": {
+        "count": 1,
+        "id": "minecraft:emerald"
+      }
+    }
+  ],
+  "processingTime": 300
+}

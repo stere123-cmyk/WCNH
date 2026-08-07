@@ -1,0 +1,583 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "poop_farm"
+	group: ""
+	id: "poop_farm"
+	order_index: 3
+	quest_links: [ ]
+	title: "粪便农业线"
+	icon: "poopsky:poop_log"
+	description: [
+		"屎→屎树→蛔虫→线→筛→铁",
+		"以及苔石、树苗、煤炭块、营火等基础材料获取"
+	]
+	quests: [
+		{
+			id: "PF001"
+			title: "制作粪便块"
+			x: 0.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪便块 = 4个粪便(2x2合成)",
+				" ",
+				"粪便块可拆回4个粪便。",
+				" ",
+				"粪便块是屎树和干屎块的基础。"
+			]
+			tasks: [{
+				id: "PFT001"
+				type: "item"
+				item: { count: 1, id: "poopsky:poop_block" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0011", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0012", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0013", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0014", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF002"
+			dependencies: ["PF001"]
+			title: "催熟粪便树苗"
+			x: 2.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"对粪便块使用骨粉/粪便催熟，",
+				"会长出粪便树苗。",
+				" ",
+				"树苗 2×2 摆放再催熟 → 粪便大树",
+				" ",
+				"大树上长有含铁/含金的粪便树叶！"
+			]
+			tasks: [{
+				id: "PFT002"
+				type: "item"
+				item: { count: 1, id: "poopsky:poop_sapling" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0021", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0022", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0023", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0024", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF003"
+			dependencies: ["PF002"]
+			title: "采集粪便原木"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"砍伐粪便大树获得粪便原木。",
+				" ",
+				"去皮：原木用斧头右键去皮，",
+				"或用切石机。",
+				" ",
+				"2×2原木=粪便木头"
+			]
+			tasks: [{
+				id: "PFT003"
+				type: "item"
+				item: { count: 1, id: "poopsky:poop_log" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0031", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0032", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0033", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0034", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF004"
+			dependencies: ["PF003"]
+			title: "获得石粒"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"挖掘粪便原木掉落石粒！",
+				" ",
+				"石粒是碎石工具的原料：",
+				"碎石斧/镐/铲/锄/剑。",
+				" ",
+				"碎石斧自带精准采集。"
+			]
+			tasks: [{
+				id: "PFT004"
+				type: "item"
+				item: { count: 4, id: "poopsky:spall" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0041", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0042", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0043", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0044", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF005"
+			dependencies: ["PF004"]
+			title: "制作苔石"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"苔石 = 9个石粒压合(3x3)",
+				" ",
+				"苔石→苔石台阶(堆粪桶材料)，",
+				"苔石→苔石墙(筛子材料)。",
+				" ",
+				"苔石台阶 × 8 = 堆粪桶！"
+			]
+			tasks: [{
+				id: "PFT005"
+				type: "item"
+				item: { count: 1, id: "minecraft:mossy_cobblestone" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0051", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0052", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0053", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0054", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF006"
+			dependencies: ["PF004"]
+			title: "制作滴水石锥"
+			x: 10.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"滴水石锥 = 3个石粒竖排",
+				" ",
+				"用途：转化泥土",
+				" ",
+				"在滴水石锥上方2格放粪便块，",
+				"下方会滴出泥土！"
+			]
+			tasks: [{
+				id: "PFT006"
+				type: "item"
+				item: { count: 1, id: "minecraft:pointed_dripstone" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0061", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0062", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0063", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0064", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF007"
+			dependencies: ["PF003"]
+			title: "获得树苗粪便球"
+			x: 0.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"用粪便类物品对堆粪桶右键堆粪，",
+				"得到树苗粪便球。",
+				" ",
+				"吃下树苗粪便球 = 获得木头！",
+				" ",
+				"(生树苗粪便球块可拆回)"
+			]
+			tasks: [{
+				id: "PFT007"
+				type: "item"
+				item: { count: 1, id: "poopsky:sapling_poop_ball" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0071", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0072", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0073", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0074", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF008"
+			dependencies: ["PF003"]
+			title: "转化煤炭块"
+			x: 2.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"用实心方块包裹(去皮)粪便原木，",
+				"等待一段时间，",
+				"会转化为煤炭块！",
+				" ",
+				"这是本整合包获取煤炭的关键途径。"
+			]
+			tasks: [{
+				id: "PFT008"
+				type: "item"
+				item: { count: 1, id: "minecraft:coal_block" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0081", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0082", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0083", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0084", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF009"
+			dependencies: ["PF008"]
+			title: "制作营火"
+			x: 4.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"煤炭块分解成煤炭，",
+				"煤炭+木棍+原木=营火(原版配方)。",
+				" ",
+				"营火用途：",
+				"• 烤蛔虫→线",
+				"• 加热装粪堆粪桶→水"
+			]
+			tasks: [{
+				id: "PFT009"
+				type: "item"
+				item: { count: 1, id: "minecraft:campfire" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0091", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0092", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0093", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0094", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF010"
+			dependencies: ["PF003"]
+			title: "获得线"
+			x: 6.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"线 = 营火/熔炉烤蛔虫",
+				" ",
+				"1个蛔虫烤1个线。",
+				" ",
+				"线是筛子的关键材料！"
+			]
+			tasks: [{
+				id: "PFT010"
+				type: "item"
+				item: { count: 1, id: "minecraft:string" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0101", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0102", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0103", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0104", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF011"
+			dependencies: ["PF010"]
+			title: "制作筛子"
+			x: 8.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"筛子 = 线 + 苔石墙：",
+				"SAS",
+				"S S",
+				"S S",
+				"(S=苔石墙, A=线)",
+				" ",
+				"筛子用途：筛屎块/沙/沙砾/仙人掌出材料！"
+			]
+			tasks: [{
+				id: "PFT011"
+				type: "item"
+				item: { count: 1, id: "poopsky:sieve_stable" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0111", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0112", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0113", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0114", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF012"
+			dependencies: ["PF005"]
+			title: "制作苔石墙"
+			x: 10.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"苔石墙 = 6个苔石(原版配方)",
+				" ",
+				"苔石墙是筛子的边框材料。"
+			]
+			tasks: [{
+				id: "PFT012"
+				type: "item"
+				item: { count: 1, id: "minecraft:mossy_cobblestone_wall" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0121", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0122", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0123", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0124", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF013"
+			dependencies: ["PF011"]
+			title: "筛出铁粒"
+			x: 8.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"用筛子筛粪便块(屎块)：",
+				"• 有机械动力时: 铁粒×8(100%)",
+				" ",
+				"筛沙子：铁粒×4(50%)",
+				" ",
+				"铁粒合成铁锭，科技线起飞！"
+			]
+			tasks: [{
+				id: "PFT013"
+				type: "item"
+				item: { count: 8, id: "minecraft:iron_nugget" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0131", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0132", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0133", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0134", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF014"
+			title: "获得金粒"
+			x: 4.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"2×2催熟的粪便大树上，",
+				"破坏含金的粪便树叶掉落金粒！",
+				" ",
+				"金粒→金屎→金块→金厕所(见村民交易章)。"
+			]
+			tasks: [{
+				id: "PFT014"
+				type: "item"
+				item: { count: 8, id: "minecraft:gold_nugget" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0141", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0142", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0143", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0144", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF015"
+			dependencies: ["PF005"]
+			title: "制作苔石台阶"
+			x: 12.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"苔石台阶 = 苔石用切石机/合成台制作",
+				" ",
+				"苔石台阶 × 8 = 堆粪桶！",
+				"(堆粪桶是本整合包的核心容器)"
+			]
+			tasks: [{
+				id: "PFT015"
+				type: "item"
+				item: { count: 8, id: "minecraft:mossy_cobblestone_slab" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0151", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0152", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0153", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0154", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF016"
+			dependencies: ["PF002"]
+			title: "采集粪便树叶"
+			x: 0.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪便大树上的普通粪便树叶。",
+				" ",
+				"打树叶有概率掉落蛔虫！",
+				"大树上还有含铁/含金的特殊树叶。"
+			]
+			tasks: [{
+				id: "PFT016"
+				type: "item"
+				item: { count: 1, id: "poopsky:poop_leaves" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0161", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0162", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0163", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0164", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF017"
+			dependencies: ["PF002"]
+			title: "含铁粪便树叶"
+			x: 2.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪便大树上有含铁的粪便树叶！",
+				" ",
+				"破坏含铁粪叶掉落铁粒。",
+				" ",
+				"这是前期获取铁的重要途径。"
+			]
+			tasks: [{
+				id: "PFT017"
+				type: "item"
+				item: { count: 1, id: "poopsky:poop_leaves_iron" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0171", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0172", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0173", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0174", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF018"
+			dependencies: ["PF002"]
+			title: "含金粪便树叶"
+			x: 6.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪便大树上有含金的粪便树叶！",
+				" ",
+				"破坏含金粪叶掉落金粒。",
+				" ",
+				"金粒→金屎→金块→金厕所的起点。"
+			]
+			tasks: [{
+				id: "PFT018"
+				type: "item"
+				item: { count: 1, id: "poopsky:poop_leaves_gold" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0181", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0182", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0183", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0184", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF019"
+			dependencies: ["PF003"]
+			title: "去皮粪便原木"
+			x: 12.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"去皮原木 = 原木用斧头右键，",
+				"或用切石机。",
+				" ",
+				"去皮粪便原木是煤炭块转化的前置！",
+				"(实心方块包裹去皮原木→煤炭块)"
+			]
+			tasks: [{
+				id: "PFT019"
+				type: "item"
+				item: { count: 1, id: "poopsky:stripped_poop_log" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0191", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0192", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0193", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0194", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "PF020"
+			dependencies: ["PF004"]
+			title: "制作碎石斧"
+			x: 12.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"碎石斧 = 2石粒 + 木棍：",
+				"MM",
+				"MS",
+				" S",
+				"(M=石粒, S=木棍)",
+				" ",
+				"碎石斧自带精准采集！",
+				"挖掘硝石簇/细雪链必需工具。"
+			]
+			tasks: [{
+				id: "PFT020"
+				type: "item"
+				item: { count: 1, id: "poopsky:spall_axe" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rPF0201", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rPF0202", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rPF0203", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rPF0204", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		}
+	]
+}

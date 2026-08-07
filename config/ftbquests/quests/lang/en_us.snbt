@@ -1,0 +1,131 @@
+{
+	chapter.1C855FE2B792ACFF.title: "欢迎来到通用厕所"
+	chapter.7752FC39647D527C.title: "poopsky基础"
+	quest.0077841E9179BE5D.quest_desc: [
+		"合成苍蝇桶放入苍蝇产出对应物品。"
+		"每种苍蝇产出不同详见JEI！"
+	]
+	quest.0077841E9179BE5D.title: "制作苍蝇桶"
+	quest.009AA6201FDFB247.quest_desc: [
+		"蛔虫 + 棍子 = 捕蝇网"
+		"用捕蝇网对苍蝇右键即可捕获。"
+	]
+	quest.009AA6201FDFB247.title: "制作捕蝇网"
+	quest.0E61CF2D0A7E1CF6.quest_desc: ["烧制粪便块获得。"]
+	quest.0E61CF2D0A7E1CF6.title: "干粪便块"
+	quest.1401C95FC3C8D7EF.quest_desc: ["苔石x3切制 = 苔石台阶x6"]
+	quest.1401C95FC3C8D7EF.title: "苔石台阶"
+	quest.19542AA391510EB8.quest_desc: [
+		"苔石台阶x6 = 堆粪桶"
+		"右键马桶或粪块可以取粪便。"
+	]
+	quest.19542AA391510EB8.title: "制作堆粪桶"
+	quest.1BF83A9EAD5BE82E.quest_desc: [
+		"通过钓鱼获得。"
+		"非开放水域钓鱼有概率获取。"
+	]
+	quest.1BF83A9EAD5BE82E.title: "蛔虫"
+	quest.1C9EB1C2FCE4997A.quest_desc: [
+		"在右侧可以找到龙尘苍蝇相关的任务。"
+		" "
+		"龙尘苍蝇可以产出："
+		"• 龙尘 (Draconium Dust)"
+		"• 觉醒龙尘 (Awakened Draconium Dust)"
+		" "
+		"完成所有任务，解锁完整的龙尘苍蝇生产链！"
+	]
+	quest.1C9EB1C2FCE4997A.title: "龙尘苍蝇任务线"
+	quest.1CAD96CB7FE58640.quest_desc: ["采矿获得。用镐子挖掘石头获得。"]
+	quest.1CAD96CB7FE58640.title: "圆石"
+	quest.23F7AD892957E279.quest_desc: [
+		"章节过关物品！"
+		" "
+		"合成配方："
+		"赛特斯石英 + 钻石粪便块 + 绿宝石粪便块"
+		"+ 紫水晶粪便块 + 龙尘粪便块 + 干粪便块 + 粪化湿件"
+		" "
+		"提交粪坑芯核完成第2章！"
+	]
+	quest.23F7AD892957E279.title: "过关：粪坑芯核"
+	quest.25CF0E5A4CCF68BD.quest_desc: ["任意苍蝇 = MEK粉碎机 = 粪化湿件"]
+	quest.25CF0E5A4CCF68BD.title: "粪化湿件"
+	quest.2C2704DDC8FF5452.quest_desc: [
+		"用捕蝇网对苍蝇右键捕获。"
+		"普通苍蝇产出蛆种子。其他颜色的苍蝇产出不同的矿物！"
+	]
+	quest.2C2704DDC8FF5452.title: "普通苍蝇"
+	quest.3A06805CE0BE02EC.quest_desc: [
+		"在丛林/沼泽/苔原群系采集。"
+		"也可用苔藓块拆解获得。"
+	]
+	quest.3A06805CE0BE02EC.title: "苔藓"
+	quest.3C5ABB900A65986B.quest_desc: ["砍树获得原木-合成木板-合成棍子"]
+	quest.3C5ABB900A65986B.title: "原木-木板-棍子"
+	quest.41917EB0C0649C77.quest_desc: [
+		"装有粪的堆粪桶会定期产出蛆。"
+		"蛆可种植也可合成蛆块。"
+	]
+	quest.41917EB0C0649C77.title: "获取蛆"
+	quest.420FF5BFFC17968B.quest_desc: [
+		"繁育箱放入两种苍蝇消耗粪便。"
+		"有概率变异出新的苍蝇类型。"
+		"放置粪便方块加速繁殖蛆块增加产量。"
+	]
+	quest.420FF5BFFC17968B.title: "苍蝇繁殖"
+	quest.45E8D2F3C94A9AEC.quest_desc: [
+		"铁苍蝇桶产出粗铁 = 烧制 = 铁锭。"
+		"或原版铁矿烧制。"
+	]
+	quest.45E8D2F3C94A9AEC.title: "铁锭"
+	quest.4A24EB58FA121E04.quest_desc: [
+		"石英x4合成 = 石英块"
+		"用于制作马桶的必需品。"
+	]
+	quest.4A24EB58FA121E04.title: "石英块"
+	quest.4A924C6DD62AF4ED.quest_desc: [
+		"切制粪便块x4 + 粪便 + 桶 = 繁育箱"
+		"放入两种苍蝇消耗粪便有概率变异出新苍蝇。"
+	]
+	quest.4A924C6DD62AF4ED.title: "制作繁育箱"
+	quest.5156C63BD3D4F24E.quest_desc: [
+		"欢迎来到通用厕所整合包！"
+		" "
+		"本整合包包含："
+		"龙之研究 / 通用厕所 / 机械动力"
+		"水晶科技 / Mekanism / AE2系列"
+		" "
+		"打开第2章开始你的冒险！"
+	]
+	quest.5156C63BD3D4F24E.title: "欢迎"
+	quest.5628F0CB25C3DBF3.quest_desc: [
+		"铁锭x3合成 = 桶"
+		"繁育箱合成需要桶。"
+	]
+	quest.5628F0CB25C3DBF3.title: "桶"
+	quest.57AACAAEE5961C3A.quest_desc: ["坐在马桶上即可产出粪便。"]
+	quest.57AACAAEE5961C3A.title: "获取粪便"
+	quest.59B399A6BBE239D4.quest_desc: ["干粪便块 = 切石机 = 切制粪便块"]
+	quest.59B399A6BBE239D4.title: "切制粪便块"
+	quest.5A721BEBF6350D8B.quest_desc: ["用空的堆粪桶右键马桶或粪块取粪。"]
+	quest.5A721BEBF6350D8B.title: "装有粪的堆粪桶"
+	quest.651794E462A29A54.quest_desc: [
+		"苔藓 + 圆石 = 苔石x2"
+		"也可在丛林/巨型针叶林地表采集。"
+	]
+	quest.651794E462A29A54.title: "苔石"
+	quest.6724B3C750B1351E.quest_desc: [
+		"可通过浅灰苍蝇桶获得。"
+		"或在原版下界挖掘下界石英矿石。"
+	]
+	quest.6724B3C750B1351E.title: "下界石英"
+	quest.6A0EF67D6A6FDD5C.quest_desc: [
+		"粪便x9合成 = 粪便块"
+		"粪便块可拆回9个粪便。"
+	]
+	quest.6A0EF67D6A6FDD5C.title: "粪便块"
+	quest.6A10F734EBE4369F.quest_desc: [
+		"石英块 + 粪便 = 马桶"
+		"放置后右键坐在上面即可产出粪便。"
+	]
+	quest.6A10F734EBE4369F.title: "制作马桶"
+}

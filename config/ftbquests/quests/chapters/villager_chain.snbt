@@ -1,0 +1,382 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "villager_chain"
+	group: ""
+	id: "villager_chain"
+	order_index: 5
+	quest_links: [ ]
+	title: "村民与交易"
+	icon: "poopsky:wooden_toilet"
+	description: [
+		"木马桶→村民职业→龙息辣椒→熔岩",
+		"以及金厕所→金粑粑的致富路线"
+	]
+	quests: [
+		{
+			id: "VC001"
+			title: "制作木马桶"
+			x: 0.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"木马桶 = 任意木板 + 粪便(poopsky马桶配方)",
+				" ",
+				"木马桶是村民的工作方块！",
+				"给村民放置木马桶，",
+				"村民获得养粪人或美食家职业。"
+			]
+			tasks: [{
+				id: "VCT001"
+				type: "item"
+				item: { count: 1, id: "poopsky:wooden_toilet" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0011", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0012", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0013", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0014", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC002"
+			dependencies: ["VC001"]
+			title: "召唤村民"
+			x: 2.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"用剪刀剪南瓜获得雕刻南瓜，",
+				"把雕刻南瓜放在蛆块/粪便块上，",
+				"会生成村民！",
+				" ",
+				"(原版雪傀儡机制改版)"
+			]
+			tasks: [{
+				id: "VCT002"
+				type: "checkmark"
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0021", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0022", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0023", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0024", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC003"
+			dependencies: ["VC002"]
+			title: "养粪人 poopmaker"
+			x: 0.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"让村民接触木马桶等工作方块，",
+				"获得养粪人职业！",
+				" ",
+				"养粪人用粪便相关物品换取绿宝石，",
+				"还出售龙息辣椒！"
+			]
+			tasks: [{
+				id: "VCT003"
+				type: "checkmark"
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0031", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0032", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0033", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0034", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC004"
+			dependencies: ["VC002"]
+			title: "美食家 gastronome"
+			x: 2.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"让村民接触木马桶等工作方块，",
+				"获得美食家职业！",
+				" ",
+				"美食家用食物/粪便烹饪产物换取绿宝石。"
+			]
+			tasks: [{
+				id: "VCT004"
+				type: "checkmark"
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0041", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0042", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0043", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0044", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC005"
+			dependencies: ["VC003", "VC004"]
+			title: "获得龙息辣椒"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"与养粪人/美食家村民交易，",
+				"购买龙息辣椒！",
+				" ",
+				"龙息辣椒可种植(辣椒藤)。",
+				" ",
+				"用途：",
+				"• 喂苍蝇→红苍蝇",
+				"• 吃下后能从硬质厕所舀熔岩"
+			]
+			tasks: [{
+				id: "VCT005"
+				type: "item"
+				item: { count: 1, id: "poopsky:dragon_breath_chili" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0051", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0052", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0053", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0054", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC006"
+			title: "制作硬质厕所"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"硬质厕所 = 粪便 + 实心方块(poopsky配方)",
+				" ",
+				"(石头/黑曜石/下界岩等上百种变体)",
+				" ",
+				"硬质厕所是舀取熔岩的关键方块。"
+			]
+			tasks: [{
+				id: "VCT006"
+				type: "item"
+				item: { count: 1, id: "poopsky:hard_toilet" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0061", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0062", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0063", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0064", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC007"
+			dependencies: ["VC005", "VC006"]
+			title: "舀取熔岩"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"吃下龙息辣椒后，",
+				"站在硬质厕所上按Shift，",
+				"用堆粪桶右键舀出熔岩！",
+				" ",
+				"熔岩+水=圆石，开启原版科技。"
+			]
+			tasks: [{
+				id: "VCT007"
+				type: "item"
+				item: { count: 1, id: "minecraft:lava_bucket" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0071", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0072", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0073", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0074", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC008"
+			dependencies: ["VC007"]
+			title: "获得圆石"
+			x: 4.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"熔岩+水=圆石！",
+				" ",
+				"圆石→熔炉、石质工具，",
+				"正式进入原版科技线。"
+			]
+			tasks: [{
+				id: "VCT008"
+				type: "item"
+				item: { count: 8, id: "minecraft:cobblestone" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0081", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0082", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0083", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0084", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC009"
+			title: "制作金厕所"
+			x: 6.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"金厕所 = 金块 + 粪便(poopsky配方)",
+				" ",
+				"金块来自金粒→金屎→金块。",
+				" ",
+				"金厕所会产出金粑粑！"
+			]
+			tasks: [{
+				id: "VCT009"
+				type: "item"
+				item: { count: 1, id: "poopsky:golden_flush_toilet" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0091", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0092", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0093", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0094", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC010"
+			dependencies: ["VC009"]
+			title: "获得金屎"
+			x: 8.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"金屎 = 8个金粒 + 粪便：",
+				"PPP",
+				"PSP",
+				"PPP",
+				"(P=金粒, S=粪便)",
+				" ",
+				"2×2金屎=金屎块。"
+			]
+			tasks: [{
+				id: "VCT010"
+				type: "item"
+				item: { count: 1, id: "poopsky:golden_poop" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0101", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0102", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0103", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0104", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC011"
+			dependencies: ["VC010"]
+			title: "获得金粑粑"
+			x: 10.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"金粑粑 = 3个金屎(无序合成)",
+				" ",
+				"金厕所也会产出金粑粑。",
+				" ",
+				"金粑粑是后期金锭的重要来源！"
+			]
+			tasks: [{
+				id: "VCT011"
+				type: "item"
+				item: { count: 1, id: "poopsky:golden_shit" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0111", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0112", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0113", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0114", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC013"
+			dependencies: ["VC006"]
+			title: "制作彩虹马桶"
+			x: 12.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"彩虹马桶是硬质厕所的彩虹材质！",
+				" ",
+				"合成：红/绿/蓝混凝土等彩色方块 + 粪便",
+				"→ 获得彩虹材质的硬质厕所(hard_toilet)",
+				" ",
+				"最炫酷的马桶，材质与普通硬质厕所不同。"
+			]
+			tasks: [{
+				id: "VCT013"
+				type: "checkmark"
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0131", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0132", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0133", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0134", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "VC014"
+			dependencies: ["VC005"]
+			title: "种植辣椒藤"
+			x: 0.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"龙息辣椒可以种植！",
+				" ",
+				"辣椒藤会长出更多辣椒，",
+				"实现龙息辣椒的自给自足。",
+				" ",
+				"辣椒还可以做成辣味粪便块。",
+				" ",
+				"辣椒藤是藤蔓方块(拿不到物品)，",
+				"用收获的辣椒做成辣味粪便块即可完成任务。"
+			]
+			tasks: [{
+				id: "VCT014"
+				type: "item"
+				item: { count: 1, id: "poopsky:chili_poop_block" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rVC0141", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rVC0142", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rVC0143", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rVC0144", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		}
+	]
+}

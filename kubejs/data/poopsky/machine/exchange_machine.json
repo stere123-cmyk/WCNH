@@ -1,0 +1,39 @@
+{
+  "name": "通用商店",
+  "tooltips": "投入通用兑换币，交换各种物品\n任务书奖励会随机给予通用兑换币",
+  "appearance": {
+    "block": "poopsky:machine/exchange_machine",
+    "hardness": 3.5,
+    "resistance": 3.5,
+    "tool_type": "minecraft:mineable/pickaxe",
+    "mining_level": "minecraft:needs_iron_tool",
+    "requires_tool": true,
+    "running": {
+      "light": 9
+    }
+  },
+  "components": [
+    {
+      "type": "custommachinery:item",
+      "id": "input",
+      "mode": "input",
+      "config": { "default": "input", "input": true, "output": false }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output",
+      "config": { "default": "output", "input": false, "output": true }
+    }
+  ],
+  "gui": [
+    { "type": "custommachinery:background", "texture": "poopsky:textures/gui/press_bg.png" },
+    { "type": "custommachinery:text", "x": 100, "y": 4, "alignment": "center", "text": { "text": "通用商店", "color": "#ffe45f", "bold": true } },
+    { "type": "custommachinery:slot", "x": 50, "y": 56, "id": "input", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:progress", "x": 82, "y": 60, "texture_empty": "poopsky:textures/gui/progress_empty.png", "texture_filled": "poopsky:textures/gui/progress_filled.png" },
+    { "type": "custommachinery:slot", "x": 126, "y": 56, "id": "output", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:config", "x": 178, "y": 8 },
+    { "type": "custommachinery:status", "x": 178, "y": 52 },
+    { "type": "custommachinery:player_inventory", "x": 8, "y": 100 }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "自动筛机",
+  "tooltips": "自动筛选任意可筛方块，产出与筛架一致，支持自动进出料",
+  "appearance": {
+    "block": "poopsky:machine/auto_sieve",
+    "hardness": 3.0,
+    "resistance": 3.0,
+    "tool_type": "minecraft:mineable/pickaxe",
+    "mining_level": "minecraft:needs_iron_tool",
+    "requires_tool": true,
+    "running": {
+      "light": 15
+    }
+  },
+  "components": [
+    {
+      "type": "custommachinery:item",
+      "id": "input",
+      "mode": "input",
+      "config": { "default": "input", "input": true, "output": false }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "out1",
+      "mode": "output",
+      "config": { "default": "output", "input": false, "output": true }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "out2",
+      "mode": "output",
+      "config": { "default": "output", "input": false, "output": true }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "out3",
+      "mode": "output",
+      "config": { "default": "output", "input": false, "output": true }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "out4",
+      "mode": "output",
+      "config": { "default": "output", "input": false, "output": true }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "out5",
+      "mode": "output",
+      "config": { "default": "output", "input": false, "output": true }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "out6",
+      "mode": "output",
+      "config": { "default": "output", "input": false, "output": true }
+    }
+  ],
+  "gui": [
+    { "type": "custommachinery:background", "texture": "poopsky:textures/gui/auto_sieve_bg.png" },
+    { "type": "custommachinery:text", "x": 100, "y": 4, "alignment": "center", "text": { "text": "自动筛机", "color": "#5fe0e0", "bold": true } },
+    { "type": "custommachinery:slot", "x": 88, "y": 30, "id": "input", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:progress", "x": 88, "y": 62, "texture_empty": "poopsky:textures/gui/progress_empty.png", "texture_filled": "poopsky:textures/gui/progress_filled.png" },
+    { "type": "custommachinery:slot", "x": 150, "y": 30, "id": "out1", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:slot", "x": 150, "y": 54, "id": "out2", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:slot", "x": 150, "y": 78, "id": "out3", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:slot", "x": 172, "y": 30, "id": "out4", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:slot", "x": 172, "y": 54, "id": "out5", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:slot", "x": 172, "y": 78, "id": "out6", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:config", "x": 178, "y": 8 },
+    { "type": "custommachinery:status", "x": 178, "y": 52 },
+    { "type": "custommachinery:player_inventory", "x": 8, "y": 100 }
+  ]
+}

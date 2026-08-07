@@ -1,0 +1,421 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "toilet_fluids"
+	group: ""
+	id: "toilet_fluids"
+	order_index: 4
+	quest_links: [ ]
+	title: "堆粪桶与流体"
+	icon: "poopsky:water_compooper"
+	description: [
+		"装水/装岩浆/装细雪堆粪桶的获取",
+		"以及硝石、雪球、烈焰棒、旋风棒等流体处理"
+	]
+	quests: [
+		{
+			id: "TF001"
+			title: "获取装水堆粪桶"
+			x: 0.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"步骤：",
+				"1. 用堆粪桶从厕所舀粪尿(装粪堆粪桶)",
+				"2. 在装粪堆粪桶下方放营火",
+				"3. 等待转化为装水堆粪桶！",
+				" ",
+				"装水堆粪桶是获取水的主要途径。"
+			]
+			tasks: [{
+				id: "TFT001"
+				type: "item"
+				item: { count: 1, id: "poopsky:water_compooper" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0011", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0012", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0013", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0014", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF002"
+			title: "获取装岩浆堆粪桶"
+			x: 2.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"步骤：",
+				"1. 吃下龙息辣椒(村民交易获得)",
+				"2. 站在硬质厕所上按Shift",
+				"3. 用堆粪桶右键舀出熔岩！",
+				" ",
+				"熔岩+水=圆石，获取圆石/熔炉的关键。"
+			]
+			tasks: [{
+				id: "TFT002"
+				type: "item"
+				item: { count: 1, id: "poopsky:lava_compooper" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0021", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0022", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0023", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0024", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF003"
+			title: "获取装细雪堆粪桶"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"步骤：",
+				"1. 厕所下方放粪便块，长出硝石芽",
+				"2. 粪便催熟为硝石簇",
+				"3. 硝石簇含水转化为冰",
+				"4. 继续处理转化为细雪",
+				" ",
+				"装细雪堆粪桶可处理出旋风棒。"
+			]
+			tasks: [{
+				id: "TFT003"
+				type: "item"
+				item: { count: 1, id: "poopsky:powder_snow_compooper" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0031", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0032", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0033", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0034", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF004"
+			title: "获得熔炉"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"熔炉 = 装粪+水的堆粪桶 + 特定摆放 + 圆石",
+				" ",
+				"（原版8圆石配方也可用）",
+				" ",
+				"熔炉是干屎块、烤蛔虫的必备工具。"
+			]
+			tasks: [{
+				id: "TFT004"
+				type: "item"
+				item: { count: 1, id: "minecraft:furnace" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0041", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0042", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0043", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0044", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF005"
+			title: "获得硝石"
+			x: 0.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"在厕所下方放置粪便块，",
+				"等待小型硝石芽生成，",
+				"用粪便催熟为硝石簇/硝石。",
+				" ",
+				"硝石+装水堆粪桶=雪球！"
+			]
+			tasks: [{
+				id: "TFT005"
+				type: "item"
+				item: { count: 1, id: "poopsky:saltpeter_shard" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0051", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0052", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0053", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0054", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF006"
+			dependencies: ["TF005"]
+			title: "制作雪球"
+			x: 2.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"把硝石放进装水堆粪桶，",
+				"转化为雪球！",
+				" ",
+				"雪球→雪块→雪(机械动力水洗/其他处理)"
+			]
+			tasks: [{
+				id: "TFT006"
+				type: "item"
+				item: { count: 1, id: "minecraft:snowball" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0061", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0062", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0063", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0064", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF007"
+			dependencies: ["TF005"]
+			title: "获得冰"
+			x: 4.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"硝石簇用水桶右键含水，",
+				"转化为冰。",
+				" ",
+				"冰是细雪转化的前置。"
+			]
+			tasks: [{
+				id: "TFT007"
+				type: "item"
+				item: { count: 1, id: "minecraft:ice" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0071", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0072", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0073", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0074", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF008"
+			dependencies: ["TF007"]
+			title: "获得细雪"
+			x: 6.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"用碎石斧(精准采集)挖硝石簇，",
+				"放到冰上再含水，",
+				"转化为细雪！",
+				" ",
+				"用桶装起细雪，用于处理旋风棒。"
+			]
+			tasks: [{
+				id: "TFT008"
+				type: "item"
+				item: { count: 1, id: "minecraft:powder_snow_bucket" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0081", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0082", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0083", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0084", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF009"
+			dependencies: ["TF002"]
+			title: "获得烈焰棒"
+			x: 0.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"把木棍放进装岩浆堆粪桶，",
+				"转化为烈焰棒！",
+				" ",
+				"烈焰棒+龙果之王=龙息(后期材料)"
+			]
+			tasks: [{
+				id: "TFT009"
+				type: "item"
+				item: { count: 1, id: "minecraft:blaze_rod" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0091", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0092", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0093", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0094", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF010"
+			dependencies: ["TF003"]
+			title: "获得旋风棒"
+			x: 2.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"把木棍放进装细雪堆粪桶，",
+				"转化为旋风棒！"
+			]
+			tasks: [{
+				id: "TFT010"
+				type: "item"
+				item: { count: 1, id: "minecraft:breeze_rod" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0101", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0102", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0103", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0104", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF011"
+			dependencies: ["TF005"]
+			title: "小型硝石芽"
+			x: 0.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"厕所下方放置粪便块，",
+				"等待生成小型硝石芽。",
+				" ",
+				"用粪便催熟硝石芽，",
+				"会依次长成中芽、大芽、硝石簇。"
+			]
+			tasks: [{
+				id: "TFT011"
+				type: "item"
+				item: { count: 1, id: "poopsky:small_saltpeter_bud" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0111", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0112", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0113", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0114", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF012"
+			dependencies: ["TF005"]
+			title: "中型硝石芽"
+			x: 2.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"小型硝石芽催熟后长成中型硝石芽。"
+			]
+			tasks: [{
+				id: "TFT012"
+				type: "item"
+				item: { count: 1, id: "poopsky:medium_saltpeter_bud" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0121", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0122", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0123", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0124", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF013"
+			dependencies: ["TF005"]
+			title: "大型硝石芽"
+			x: 4.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"中型硝石芽催熟后长成大型硝石芽。"
+			]
+			tasks: [{
+				id: "TFT013"
+				type: "item"
+				item: { count: 1, id: "poopsky:large_saltpeter_bud" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0131", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0132", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0133", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0134", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF014"
+			dependencies: ["TF005"]
+			title: "硝石簇"
+			x: 6.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"大型硝石芽催熟后长成硝石簇。",
+				" ",
+				"硝石簇含水→冰，",
+				"再处理→细雪(用碎石斧精准采集挖取)"
+			]
+			tasks: [{
+				id: "TFT014"
+				type: "item"
+				item: { count: 1, id: "poopsky:saltpeter_cluster" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0141", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0142", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0143", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0144", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "TF015"
+			dependencies: ["TF005"]
+			title: "制作硝石块"
+			x: 8.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"硝石块 = 4个硝石(2x2)",
+				" ",
+				"硝石用途：",
+				"• 装水堆粪桶+硝石=雪球",
+				"• 硝石块可拆回硝石"
+			]
+			tasks: [{
+				id: "TFT015"
+				type: "item"
+				item: { count: 1, id: "poopsky:saltpeter_block" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rTF0151", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rTF0152", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rTF0153", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rTF0154", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		}
+	]
+}

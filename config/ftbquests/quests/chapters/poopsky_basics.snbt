@@ -1,0 +1,384 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "poopsky_basics"
+	group: ""
+	id: "poopsky_basics"
+	order_index: 1
+	quest_links: [ ]
+	title: "poopsky基础"
+	icon: "poopsky:flush_toilet"
+	description: [
+		"通用厕所模组基础教程",
+		"学习粪便、堆粪桶、蛆、苍蝇的获取与繁殖"
+	]
+	quests: [
+		{
+			id: "B001"
+			title: "制作马桶"
+			x: 0.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"马桶可以让你产出粪便！",
+				" ",
+				"合成配方：",
+				"石英块/石头等方块 + 粪便 → 马桶",
+				" ",
+				"合成后放置，右键坐在上面即可产出粪便"
+			]
+			tasks: [{
+				id: "BT001"
+				type: "item"
+				item: { count: 1, id: "poopsky:flush_toilet" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0011", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0012", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0013", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0014", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B002"
+			title: "制作堆粪桶"
+			x: 2.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"堆粪桶可以储存粪便并产出蛆",
+				" ",
+				"合成配方：",
+				"苔石台阶 × 8 → 堆粪桶",
+				"(苔石台阶 = 苔石用切石机/合成台制作)",
+				" ",
+				"用堆粪桶右键马桶或粪块可以舀取粪便"
+			]
+			tasks: [{
+				id: "BT002"
+				type: "item"
+				item: { count: 1, id: "poopsky:compooper" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0021", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0022", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0023", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0024", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B003"
+			dependencies: ["B001"]
+			title: "获取粪便"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"在马桶上坐下即可产出粪便",
+				" ",
+				"也可以用粪便合成粪便块(2x2)，",
+				"粪便块可拆分回4个粪便"
+			]
+			tasks: [{
+				id: "BT003"
+				type: "item"
+				item: { count: 16, id: "poopsky:poop" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0031", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0032", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0033", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0034", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B004"
+			dependencies: ["B002"]
+			title: "制作装粪堆粪桶"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"用堆粪桶从马桶或粪块舀取粪尿，",
+				"得到装有粪的堆粪桶(urine_compooper)。",
+				" ",
+				"这是获取蛆的第一步！",
+				"装粪堆粪桶会定期产出蛆。"
+			]
+			tasks: [{
+				id: "BT004"
+				type: "item"
+				item: { count: 1, id: "poopsky:urine_compooper" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0041", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0042", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0043", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0044", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B005"
+			dependencies: ["B004"]
+			title: "获取蛆"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"装粪堆粪桶会定期产出蛆(蛆种子)。",
+				" ",
+				"蛆种子可以种植(蛆块)，",
+				"9个蛆种子合成1个蛆块。",
+				" ",
+				"蛆也是后续苍蝇系统的核心材料。"
+			]
+			tasks: [{
+				id: "BT005"
+				type: "item"
+				item: { count: 8, id: "poopsky:maggots_seeds" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0051", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0052", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0053", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0054", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B006"
+			title: "制作捕蝇网"
+			x: 0.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"捕蝇网可以捕获苍蝇",
+				" ",
+				"合成配方：",
+				"蛔虫 × 3 + 木棍 → 捕蝇网",
+				" ",
+				"蛔虫获取见「苍蝇大全」章节"
+			]
+			tasks: [{
+				id: "BT006"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly_catcher" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0061", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0062", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0063", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0064", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B007"
+			dependencies: ["B006"]
+			title: "捕获普通苍蝇"
+			x: 2.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"用捕蝇网对苍蝇右键即可捕获",
+				" ",
+				"普通苍蝇放进苍蝇桶产出蛆种子。",
+				" ",
+				"其他颜色的苍蝇产出不同的矿物与材料，",
+				"详见「苍蝇大全」章节！"
+			]
+			tasks: [{
+				id: "BT007"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0071", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0072", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0073", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0074", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B008"
+			title: "制作繁育箱"
+			x: 4.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱可以用于苍蝇变异繁殖",
+				" ",
+				"合成配方：",
+				"切割粪块 × 8 + 粪便 + 桶 → 繁育箱",
+				" ",
+				"放入两种不同的苍蝇，消耗粪便，",
+				"约20%概率变异出新的苍蝇类型"
+			]
+			tasks: [{
+				id: "BT008"
+				type: "item"
+				item: { count: 1, id: "poopsky:breeding_chest" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0081", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0082", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0083", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0084", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B009"
+			dependencies: ["B007", "B008"]
+			title: "苍蝇繁殖"
+			x: 6.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"在繁育箱中放入两种不同的苍蝇繁殖：",
+				" ",
+				"• 消耗附近的粪便",
+				"• 约20%概率变异出新的苍蝇类型",
+				" ",
+				"杂交配方大全见「苍蝇大全」章节。",
+				"例如：白苍蝇 + 黑苍蝇 = 灰苍蝇。"
+			]
+			tasks: [{
+				id: "BT009"
+				type: "checkmark"
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0091", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0092", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0093", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0094", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B010"
+			dependencies: ["B003"]
+			title: "制作切割粪块"
+			x: 8.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"切割粪块 = 2x2 干屎块合成",
+				"或切石机处理干屎块。",
+				" ",
+				"切割粪块是繁育箱的配方材料！"
+			]
+			tasks: [{
+				id: "BT010"
+				type: "item"
+				item: { count: 1, id: "poopsky:cut_poop_block" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0101", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0102", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0103", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0104", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B011"
+			dependencies: ["B005"]
+			title: "制作蛆块"
+			x: 10.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"蛆块 = 9个蛆种子(3x3)",
+				" ",
+				"蛆块用途：",
+				"• 桶+蛆块=苍蝇桶",
+				"• 雕刻南瓜放蛆块上生成苍蝇",
+				"• 蛆块可拆回9个蛆种子"
+			]
+			tasks: [{
+				id: "BT011"
+				type: "item"
+				item: { count: 1, id: "poopsky:maggots_block" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0111", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0112", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0113", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0114", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B012"
+			title: "制作蛔虫方块"
+			x: 0.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"蛔虫方块 = 9个蛔虫(3x3)",
+				"可拆回9个蛔虫。",
+				" ",
+				"蛔虫方块用途：",
+				"• 苍蝇被蛔虫方块击杀 → 白苍蝇！",
+				"• 蛔虫藤蔓生长的基础"
+			]
+			tasks: [{
+				id: "BT012"
+				type: "item"
+				item: { count: 1, id: "poopsky:roundworm_block" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0121", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0122", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0123", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0124", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		},
+		{
+			id: "B013"
+			dependencies: ["B005"]
+			title: "烤蛆"
+			x: 12.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"烤蛆 = 熔炉/烟熏炉烤蛆种子",
+				" ",
+				"烤蛆是食物，",
+				"也是poopsky食物体系的材料。"
+			]
+			tasks: [{
+				id: "BT013"
+				type: "item"
+				item: { count: 1, id: "poopsky:baked_maggots" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rB0131", type: "item", item: "poopsky:coin_basic", count: 1 },
+				{ id: "rB0132", type: "item", item: "poopsky:coin_basic", count: 2 },
+				{ id: "rB0133", type: "item", item: "poopsky:coin_basic", count: 3 },
+				{ id: "rB0134", type: "item", item: "poopsky:coin_basic", count: 5 }
+			]
+		}
+	]
+}

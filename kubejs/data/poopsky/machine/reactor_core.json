@@ -1,0 +1,102 @@
+{
+  "name": "粪化加工中心",
+  "tooltips": "放入功能卡切换模式：苍蝇/筛矿/结晶/升级，消耗尿液加工矿物",
+  "appearance": {
+    "block": "poopsky:machine/reactor_core",
+    "hardness": 3.0,
+    "resistance": 3.0,
+    "tool_type": "minecraft:mineable/pickaxe",
+    "mining_level": "minecraft:needs_iron_tool",
+    "requires_tool": true,
+    "running": {
+      "light": 15
+    }
+  },
+  "components": [
+    {
+      "type": "custommachinery:item_filter",
+      "id": "card_slot",
+      "whitelist": ["poopsky:fly_card", "poopsky:sieve_card", "poopsky:crystal_card", "poopsky:upgrade_card"]
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input_a",
+      "mode": "input",
+      "config": { "default": "input", "input": true, "output": false }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input_b",
+      "mode": "input",
+      "config": { "default": "input", "input": true, "output": false }
+    },
+    {
+      "type": "custommachinery:item_fluid",
+      "id": "fluid_in",
+      "mode": "input",
+      "tanks": ["urine"],
+      "whitelist": ["poopsky:urine_bucket", "minecraft:bucket"],
+      "config": { "default": "input", "input": true, "output": false }
+    },
+    {
+      "type": "custommachinery:fluid",
+      "capacity": 16000,
+      "id": "urine",
+      "mode": "input",
+      "whitelist": ["poopsky:urine"],
+      "config": { "default": "input", "input": true, "output": false }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output",
+      "config": { "default": "output", "input": false, "output": true }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output2",
+      "mode": "output",
+      "config": { "default": "output", "input": false, "output": true }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output3",
+      "mode": "output",
+      "config": { "default": "output", "input": false, "output": true }
+    }
+  ],
+  "gui": [
+    { "type": "custommachinery:background", "texture": "poopsky:textures/gui/reactor_bg.png" },
+    { "type": "custommachinery:text", "x": 100, "y": 4, "alignment": "center", "text": { "text": "粪化加工中心", "color": "#5fe0e0", "bold": true } },
+    { "type": "custommachinery:slot", "x": 10, "y": 30, "id": "fluid_in", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:fluid", "x": 32, "y": 30, "width": 22, "height": 64, "id": "urine", "texture": "poopsky:textures/gui/tank.png", "orientation": "bottom" },
+    { "type": "custommachinery:slot", "x": 68, "y": 30, "id": "card_slot", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:slot", "x": 96, "y": 30, "id": "input_a", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:slot", "x": 124, "y": 30, "id": "input_b", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:progress", "x": 80, "y": 62, "texture_empty": "poopsky:textures/gui/progress_empty.png", "texture_filled": "poopsky:textures/gui/progress_filled.png" },
+    { "type": "custommachinery:slot", "x": 156, "y": 30, "id": "output", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:slot", "x": 156, "y": 54, "id": "output2", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:slot", "x": 156, "y": 78, "id": "output3", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:config", "x": 178, "y": 8 },
+    { "type": "custommachinery:status", "x": 178, "y": 52 },
+    {
+      "type": "custommachinery:text",
+      "x": 150,
+      "y": 38,
+      "text": "多方块"
+    },
+    {
+      "type": "custommachinery:bar",
+      "x": 178,
+      "y": 38,
+      "id": "structure",
+      "width": 10,
+      "height": 10,
+      "texture_empty": "poopsky:textures/gui/struct_off.png",
+      "texture_filled": "poopsky:textures/gui/struct_on.png",
+      "max": 1,
+      "tooltips": "多方块结构：绿=成型可用，红=未成型不可用"
+    },
+    { "type": "custommachinery:player_inventory", "x": 8, "y": 100 }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "poopsky_basics"
+	group: ""
+	id: "poopsky_basics"
+	order_index: 1
+	quest_links: [ ]
+	title: "poopsky基础"
+	icon: "poopsky:flush_toilet"
+	description: [
+		"通用厕所模组基础教程",
+		"学习粪便、堆粪桶、蛆、苍蝇的获取与繁殖"
+	]
+	quests: [
+		{
+			id: "poopsky_quest_1"
+			title: "制作马桶"
+			x: 0.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"马桶可以让你产出粪便！",
+				" ",
+				"合成配方：",
+				"石英块 + 粪便 → 马桶",
+				" ",
+				"合成后放置，右键坐在上面即可产出粪便"
+			]
+			tasks: [{
+				id: "poopsky_task_1"
+				type: "item"
+				item: "poopsky:flush_toilet"
+			}]
+			rewards: []
+		},
+		{
+			id: "poopsky_quest_2"
+			title: "制作堆粪桶"
+			x: 2.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"堆粪桶可以储存粪便并产出蛆",
+				" ",
+				"合成配方：",
+				"苔石台阶 × 6 → 堆粪桶",
+				" ",
+				"用堆粪桶右键马桶或粪块可以舀取粪便"
+			]
+			tasks: [{
+				id: "poopsky_task_2"
+				type: "item"
+				item: "poopsky:compooper"
+			}]
+			rewards: []
+		},
+		{
+			id: "poopsky_quest_3"
+			title: "获取粪便"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"在马桶上坐下即可产出粪便",
+				" ",
+				"也可以用9个粪便合成粪便块",
+				"粪便块可以拆分成9个粪便"
+			]
+			tasks: [{
+				id: "poopsky_task_3"
+				type: "item"
+				item: "poopsky:poop"
+				count: 16L
+			}]
+			rewards: []
+		},
+		{
+			id: "poopsky_quest_4"
+			title: "获取蛆"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"装有粪的堆粪桶会定期产出蛆",
+				" ",
+				"用堆粪桶右键马桶或粪块舀取粪便，",
+				"使其变成装有粪的堆粪桶(urine_compooper)",
+				" ",
+				"蛆可以种植或合成蛆块"
+			]
+			tasks: [{
+				id: "poopsky_task_4"
+				type: "item"
+				item: "poopsky:maggots_seeds"
+				count: 8L
+			}]
+			rewards: []
+		},
+		{
+			id: "poopsky_quest_5"
+			title: "制作捕蝇网"
+			x: 0.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"捕蝇网可以捕获苍蝇",
+				" ",
+				"合成配方：",
+				"蛔虫 + 棍子 → 捕蝇网",
+				" ",
+				"蛔虫可以通过钓鱼获得"
+			]
+			tasks: [{
+				id: "poopsky_task_5"
+				type: "item"
+				item: "poopsky:fly_catcher"
+			}]
+			rewards: []
+		},
+		{
+			id: "poopsky_quest_6"
+			title: "捕获普通苍蝇"
+			x: 2.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"用捕蝇网对苍蝇右键即可捕获",
+				" ",
+				"普通苍蝇产出蛆种子",
+				" ",
+				"其他颜色的苍蝇产出不同的矿物！"
+			]
+			tasks: [{
+				id: "poopsky_task_6"
+				type: "item"
+				item: "poopsky:fly_spawn_egg"
+			}]
+			rewards: []
+		},
+		{
+			id: "poopsky_quest_7"
+			title: "制作繁育箱"
+			x: 4.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱可以用于苍蝇变异繁殖",
+				" ",
+				"合成配方：",
+				"切制粪便块 × 4 + 粪便 + 桶 → 繁育箱",
+				" ",
+				"放入两种不同的苍蝇，消耗粪便，",
+				"有一定概率变异出新的苍蝇类型"
+			]
+			tasks: [{
+				id: "poopsky_task_7"
+				type: "item"
+				item: "poopsky:breeding_chest"
+			}]
+			rewards: []
+		},
+		{
+			id: "poopsky_quest_8"
+			title: "苍蝇繁殖"
+			x: 6.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"繁育箱中使用两种苍蝇繁殖：",
+				" ",
+				"放入两种不同类型的苍蝇",
+				"消耗附近的粪便",
+				"有一定概率变异出新的苍蝇类型",
+				" ",
+				"放置粪便方块可以加速繁殖",
+				"放置蛆块可以增加产量"
+			]
+			tasks: [{
+				id: "poopsky_task_8"
+				type: "checkmark"
+			}]
+			rewards: []
+		}
+	]
+}

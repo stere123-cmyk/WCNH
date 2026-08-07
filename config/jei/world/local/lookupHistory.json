@@ -1,7 +1,0 @@
-[
-  {"version":1},
-  {"ingredient":{"id":"poopsky:fly","components":{"poopsky:fly_type":"lead"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"poopsky:fly","components":{"poopsky:fly_type":"osmium"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"poopsky:fly","components":{"poopsky:fly_type":"fluorite"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"poopsky:sieve_stable"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

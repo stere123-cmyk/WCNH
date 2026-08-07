@@ -1,0 +1,69 @@
+{
+  "name": "炼粪锅",
+  "tooltips": "用粪水与粪碳炼制恶臭瓶等炼粪术产物",
+  "appearance": {
+    "block": "poopsky:machine/fecal_cauldron",
+    "hardness": 2.0,
+    "resistance": 2.0,
+    "tool_type": "minecraft:mineable/pickaxe",
+    "mining_level": "minecraft:needs_iron_tool",
+    "requires_tool": true
+  },
+  "components": [
+    {
+      "type": "custommachinery:item_fluid",
+      "id": "fluid_in",
+      "mode": "input",
+      "tanks": ["fecal_water"],
+      "whitelist": ["poopsky:fecal_water_bucket", "minecraft:bucket"],
+      "config": { "default": "input", "input": true, "output": false }
+    },
+    {
+      "type": "custommachinery:fluid",
+      "capacity": 4000,
+      "id": "fecal_water",
+      "mode": "input",
+      "whitelist": ["poopsky:fecal_water"],
+      "config": { "default": "input", "input": true, "output": false }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input1",
+      "mode": "input",
+      "config": { "default": "input", "input": true, "output": false }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input2",
+      "mode": "input",
+      "config": { "default": "input", "input": true, "output": false }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "fuel",
+      "mode": "input",
+      "whitelist": ["poopsky:fecal_coal"],
+      "config": { "default": "input", "input": true, "output": false }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output",
+      "config": { "default": "output", "input": false, "output": true }
+    }
+  ],
+  "gui": [
+    { "type": "custommachinery:background", "texture": "poopsky:textures/gui/cauldron_bg.png" },
+    { "type": "custommachinery:text", "x": 100, "y": 4, "alignment": "center", "text": { "text": "炼粪锅", "color": "#5fe0e0", "bold": true } },
+    { "type": "custommachinery:slot", "x": 10, "y": 30, "id": "fluid_in", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:fluid", "x": 32, "y": 30, "width": 22, "height": 64, "id": "fecal_water", "texture": "poopsky:textures/gui/tank.png", "orientation": "bottom" },
+    { "type": "custommachinery:slot", "x": 68, "y": 30, "id": "input1", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:slot", "x": 96, "y": 30, "id": "input2", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:slot", "x": 124, "y": 30, "id": "fuel", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:progress", "x": 80, "y": 62, "texture_empty": "poopsky:textures/gui/progress_empty.png", "texture_filled": "poopsky:textures/gui/progress_filled.png" },
+    { "type": "custommachinery:slot", "x": 156, "y": 30, "id": "output", "texture": "poopsky:textures/gui/machine_slot.png" },
+    { "type": "custommachinery:config", "x": 178, "y": 8 },
+    { "type": "custommachinery:status", "x": 178, "y": 52 },
+    { "type": "custommachinery:player_inventory", "x": 8, "y": 100 }
+  ]
+}

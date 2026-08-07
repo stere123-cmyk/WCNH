@@ -1,0 +1,1040 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "fecal_tech"
+	group: ""
+	id: "fecal_tech"
+	order_index: 7
+	quest_links: [ ]
+	title: "粪化科技"
+	icon: "poopsky:reactor_core"
+	description: [
+		"5台CustomMachinery自定义机器",
+		"粪化生态、母岩矿物体系、功能卡、粪化处理器",
+		"以及自定义苍蝇（龙尘/觉醒龙/矿物苍蝇）"
+	]
+	quests: [
+		{
+			id: "CM001"
+			title: "高压机"
+			x: 0.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"高压机(CustomMachinery机器)：",
+				"• 粪碳 → 煤 (100tick)",
+				"• 煤 → 钻石 (800tick)",
+				" ",
+				"粪碳来自发光腐苔烧制(见粪化生态)。",
+				"煤→钻石是中期刷钻石的手段！"
+			]
+			tasks: [{
+				id: "CMT001"
+				type: "item"
+				item: { count: 1, id: "poopsky:press" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0011", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0012", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0013", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0014", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM002"
+			title: "炼粪锅"
+			x: 2.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"炼粪锅(CustomMachinery机器)：",
+				"材料×2 + 粪水500 + 粪碳 → 药水",
+				" ",
+				"产出恶臭瓶/清香瓶/腐臭弹/销魂香",
+				"及药水的延长/强化/飞溅变体。"
+			]
+			tasks: [{
+				id: "CMT002"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecal_cauldron" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0021", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0022", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0023", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0024", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM003"
+			title: "模式卡刻印机"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"模式卡刻印机(CustomMachinery机器)：",
+				"空白卡 + 材料×2 + 粪便×8 + 尿500 → 功能卡",
+				" ",
+				"可以刻印：",
+				"• 苍蝇卡(角质层)",
+				"• 筛矿卡(铁粒)",
+				"• 结晶卡(紫水晶碎片)",
+				"• 升级卡(下界合金碎片)"
+			]
+			tasks: [{
+				id: "CMT003"
+				type: "item"
+				item: { count: 1, id: "poopsky:imprinter" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0031", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0032", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0033", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0034", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM004"
+			dependencies: ["CM003"]
+			title: "粪化加工中心"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪化加工中心(CustomMachinery多方块)：",
+				"机器贴前层中心，周围26格全放粪化母岩！",
+				" ",
+				"插卡切模式：",
+				"• 苍蝇卡：苍蝇×8+尿→肌肉/角质/丝线",
+				"• 筛矿卡：碎石×8+矿物粪块→矿粒×4",
+				"• 结晶卡：矿物块+矿物粪块→1级母岩+矿物簇",
+				"• 升级卡：母岩升级(lv0→4)"
+			]
+			tasks: [{
+				id: "CMT004"
+				type: "item"
+				item: { count: 1, id: "poopsky:reactor_core" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0041", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0042", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0043", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0044", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM005"
+			title: "自动筛机"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"自动筛机(CustomMachinery机器)：",
+				"自动筛分手筛架的全部配方，且更快！",
+				" ",
+				"支持：仙人掌→龙果、屎块→铁粒/锌粒、",
+				"沙砾→燧石/火药/嗅探蛋、沙子→粘土/铁粒/金粒、",
+				"7种矿物粪块→对应矿物、",
+				"海粪块→鹦鹉螺/海洋之心、凋零粪块→下界合金碎片…"
+			]
+			tasks: [{
+				id: "CMT005"
+				type: "item"
+				item: { count: 1, id: "poopsky:auto_sieve" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0051", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0052", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0053", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0054", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM010"
+			title: "制作粪土"
+			x: 0.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪便块把泥土肥化成粪土。",
+				" ",
+				"粪土是粪化生态的地基，",
+				"会长出粪花/粪蘑菇/发光腐苔/氮磷结晶。"
+			]
+			tasks: [{
+				id: "CMT010"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecal_soil" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0101", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0102", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0103", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0104", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM011"
+			dependencies: ["CM010"]
+			title: "粪蘑菇与粪花"
+			x: 2.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪土上自然生长：",
+				"• 粪蘑菇(红蘑菇外观)",
+				"• 粪花：黄色/紫色/红色",
+				" ",
+				"粪蘑菇/粪花是炼粪锅的药水材料！"
+			]
+			tasks: [{
+				id: "CMT011"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecal_mushroom" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0111", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0112", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0113", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0114", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM012"
+			dependencies: ["CM010"]
+			title: "发光腐苔"
+			x: 4.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪土上长出的发光苔藓，",
+				"亮度9，可做照明。",
+				" ",
+				"烧制发光腐苔获得粪碳！"
+			]
+			tasks: [{
+				id: "CMT012"
+				type: "item"
+				item: { count: 1, id: "poopsky:glow_rot_moss" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0121", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0122", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0123", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0124", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM013"
+			dependencies: ["CM010"]
+			title: "氮磷结晶"
+			x: 6.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪土上长出的青色发光晶体，",
+				"炼磷/肥料的原料。",
+				" ",
+				"也是炼粪锅的配方材料。"
+			]
+			tasks: [{
+				id: "CMT013"
+				type: "item"
+				item: { count: 1, id: "poopsky:nitrogen_crystal" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0131", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0132", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0133", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0134", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM014"
+			dependencies: ["CM010"]
+			title: "磷矿石与磷粉"
+			x: 8.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪土下聚成磷矿沉积层，",
+				"挖掘磷矿石获得磷粉。",
+				" ",
+				"磷粉是火药原料！"
+			]
+			tasks: [{
+				id: "CMT014"
+				type: "item"
+				item: { count: 1, id: "poopsky:phosphorite_ore" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0141", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0142", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0143", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0144", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM015"
+			dependencies: ["CM012"]
+			title: "制作粪碳"
+			x: 10.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪碳 = 烧制发光腐苔。",
+				" ",
+				"粪碳用途：",
+				"• 高压机原料(→煤→钻石)",
+				"• 炼粪锅燃料"
+			]
+			tasks: [{
+				id: "CMT015"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecal_coal" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0151", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0152", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0153", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0154", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM020"
+			dependencies: ["CM002"]
+			title: "恶臭瓶"
+			x: 0.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"炼粪锅配方：",
+				"粪蘑菇 + 腐肉 + 粪水500 + 粪碳 → 恶臭瓶",
+				" ",
+				"变体：延长/强化/飞溅",
+				"(红石/荧石粉/火药调制)"
+			]
+			tasks: [{
+				id: "CMT020"
+				type: "item"
+				item: { count: 1, id: "poopsky:stink_potion" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0201", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0202", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0203", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0204", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM021"
+			dependencies: ["CM002"]
+			title: "清香瓶"
+			x: 2.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"炼粪锅配方：",
+				"紫色粪花 + 蜂蜜瓶 + 粪水500 + 粪碳 → 清香瓶",
+				" ",
+				"变体：延长/强化/飞溅"
+			]
+			tasks: [{
+				id: "CMT021"
+				type: "item"
+				item: { count: 1, id: "poopsky:fragrance_potion" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0211", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0212", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0213", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0214", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM022"
+			dependencies: ["CM002"]
+			title: "腐臭弹"
+			x: 4.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"炼粪锅配方：",
+				"红色粪花 + 氮磷结晶 + 粪水500 + 粪碳 → 腐臭弹",
+				" ",
+				"范围腐蚀效果。"
+			]
+			tasks: [{
+				id: "CMT022"
+				type: "item"
+				item: { count: 1, id: "poopsky:rot_bomb" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0221", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0222", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0223", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0224", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM023"
+			dependencies: ["CM002"]
+			title: "销魂香"
+			x: 6.0d
+			y: 4.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"炼粪锅配方：",
+				"粪蘑菇 + 金粒 + 粪水500 + 粪碳 → 销魂香",
+				" ",
+				"区域香气效果。"
+			]
+			tasks: [{
+				id: "CMT023"
+				type: "item"
+				item: { count: 1, id: "poopsky:allure_incense" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0231", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0232", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0233", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0234", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM025"
+			dependencies: ["CM003"]
+			title: "空白功能卡"
+			x: 0.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"空白功能卡是刻印机的底材，",
+				"在刻印机中刻印出4种功能卡。"
+			]
+			tasks: [{
+				id: "CMT025"
+				type: "item"
+				item: { count: 1, id: "poopsky:blank_card" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0251", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0252", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0253", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0254", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM026"
+			dependencies: ["CM025"]
+			title: "刻印功能卡"
+			x: 2.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"4种功能卡：",
+				"• 苍蝇卡(角质层×2) → 加工中心苍蝇模式",
+				"• 筛矿卡(铁粒×2) → 加工中心筛矿模式",
+				"• 结晶卡(紫水晶碎片×2) → 加工中心结晶模式",
+				"• 升级卡(下界合金碎片×2) → 加工中心升级模式",
+				" ",
+				"均需：空白卡 + 材料×2 + 粪便×8 + 尿500"
+			]
+			tasks: [{
+				id: "CMT026"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly_card" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0261", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0262", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0263", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0264", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM030"
+			dependencies: ["CM004"]
+			title: "苍蝇肌肉"
+			x: 4.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪化加工中心苍蝇模式：",
+				"苍蝇×8 + 尿100 → 肌肉×3 + 角质×2 + 丝线×1",
+				" ",
+				"需要苍蝇卡。"
+			]
+			tasks: [{
+				id: "CMT030"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly_muscle" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0301", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0302", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0303", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0304", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM031"
+			dependencies: ["CM004"]
+			title: "苍蝇角质层"
+			x: 6.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"苍蝇角质层：",
+				"加工中心苍蝇模式产物，",
+				"也是刻印苍蝇卡的材料！"
+			]
+			tasks: [{
+				id: "CMT031"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly_cuticle" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0311", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0312", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0313", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0314", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM032"
+			dependencies: ["CM004"]
+			title: "苍蝇丝线"
+			x: 8.0d
+			y: 6.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"苍蝇丝线：",
+				"加工中心苍蝇模式产物，",
+				"高级合成材料。"
+			]
+			tasks: [{
+				id: "CMT032"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly_silk" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0321", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0322", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0323", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0324", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM040"
+			dependencies: ["CM004"]
+			title: "失活母岩"
+			x: 0.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"失活母岩是加工中心多方块的骨架材料，",
+				"挖掘母岩掉落，",
+				"用尿可以复活回1级母岩。",
+				" ",
+				"加工中心多方块 = 机器+26格母岩"
+			]
+			tasks: [{
+				id: "CMT040"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecal_budding_deactivated" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0401", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0402", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0403", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0404", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM041"
+			dependencies: ["CM040"]
+			title: "1级粪化母岩"
+			x: 2.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"结晶模式：矿物块 + 对应矿物粪块 + 尿500",
+				"→ 1级母岩 + 矿物簇",
+				" ",
+				"母岩随机tick生长芽/簇，",
+				"还会长出粪便水晶！"
+			]
+			tasks: [{
+				id: "CMT041"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecal_diamond_budding_0" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0411", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0412", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0413", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0414", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM042"
+			dependencies: ["CM041"]
+			title: "4级粪化母岩"
+			x: 4.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"升级模式：母岩lv + 尿500 → 母岩lv+1",
+				"(升级卡不消耗)",
+				" ",
+				"升到4级母岩，",
+				"是矿物产出效率的关键！"
+			]
+			tasks: [{
+				id: "CMT042"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecal_diamond_budding_3" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0421", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0422", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0423", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0424", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM043"
+			dependencies: ["CM041"]
+			title: "矿物簇"
+			x: 6.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"结晶模式产出矿物簇(物品)。",
+				"母岩上也会长出簇方块，",
+				"概率掉落：普通/损坏/过度损坏簇。",
+				" ",
+				"损坏簇烧炼=矿物粉，粉再烧=矿物。",
+				"7种矿物：钻石/绿宝石/紫水晶/龙尘/觉醒龙尘/下界合金/幽匿"
+			]
+			tasks: [{
+				id: "CMT043"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecal_diamond_cluster_item" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0431", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0432", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0433", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0434", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM044"
+			dependencies: ["CM041"]
+			title: "矿粒"
+			x: 8.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"筛矿模式：碎石×8 + 对应矿物粪块 + 尿200",
+				"→ 矿粒×4",
+				" ",
+				"矿粒是7种矿物的高效产出途径！"
+			]
+			tasks: [{
+				id: "CMT044"
+				type: "item"
+				item: { count: 4, id: "poopsky:fecal_diamond_grit" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0441", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0442", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0443", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0444", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM045"
+			dependencies: ["CM043"]
+			title: "矿物粉"
+			x: 10.0d
+			y: 8.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"损坏/过度损坏矿物簇烧炼 → 矿物粉，",
+				"矿物粉再烧炼 → 对应矿物。",
+				" ",
+				"循环利用效率低但稳定。"
+			]
+			tasks: [{
+				id: "CMT045"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecal_diamond_dust" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0451", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0452", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0453", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0454", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM050"
+			dependencies: ["CM040"]
+			title: "钻石粪便块"
+			x: 0.0d
+			y: 10.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"7种矿物粪便/粪便块：",
+				"钻石/绿宝石/紫水晶/龙尘/觉醒龙尘/下界合金/幽匿",
+				" ",
+				"用途：",
+				"• 加工中心筛矿/结晶模式的原料",
+				"• 自动筛机筛出对应矿物",
+				"• 烧炼获得矿物"
+			]
+			tasks: [{
+				id: "CMT050"
+				type: "item"
+				item: { count: 1, id: "poopsky:diamond_poop_block" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0501", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0502", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0503", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0504", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM051"
+			dependencies: ["CM040"]
+			title: "幽匿粪便块"
+			x: 2.0d
+			y: 10.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"幽匿粪便块：",
+				"• 自动筛机筛出回声碎片/幽匿方块",
+				"• 母岩体系中的特殊一员"
+			]
+			tasks: [{
+				id: "CMT051"
+				type: "item"
+				item: { count: 1, id: "poopsky:sculk_poop_block" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0511", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0512", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0513", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0514", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM060"
+			title: "粪坑芯核"
+			x: 4.0d
+			y: 10.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪坑芯核是第1章过关物品！",
+				"粪坑系统(第4章)的核心组件。"
+			]
+			tasks: [{
+				id: "CMT060"
+				type: "item"
+				item: { count: 1, id: "poopsky:pit_core_chip" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0601", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0602", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0603", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0604", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM061"
+			dependencies: ["CM060"]
+			title: "被粪包裹的碎石"
+			x: 6.0d
+			y: 10.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"石头泡在粪水里，",
+				"吸收物质变成被粪包裹的碎石。",
+				" ",
+				"鼓风机吹粪包裹物 → 矿物！"
+			]
+			tasks: [{
+				id: "CMT061"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecal_wrapped_cobble" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0611", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0612", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0613", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0614", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM062"
+			dependencies: ["CM060"]
+			title: "鼓风机"
+			x: 8.0d
+			y: 10.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"鼓风机(单方块，4朝向)：",
+				"向前吹风，",
+				"把被粪包裹的碎石吹成矿物！",
+				" ",
+				"粪坑系统的核心处理方块。"
+			]
+			tasks: [{
+				id: "CMT062"
+				type: "item"
+				item: { count: 1, id: "poopsky:blower" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0621", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0622", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0623", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0624", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM070"
+			title: "粪化湿件"
+			x: 0.0d
+			y: 12.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪化湿件是处理器合成链的起点：",
+				"• 熔炉熔炼 → R类粪化湿件",
+				"• MEK富集仓富集 → A类粪化湿件",
+				" ",
+				"批量粪化可得AE2/RS系列处理器！"
+			]
+			tasks: [{
+				id: "CMT070"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecalized_wet_component" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0701", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0702", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0703", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0704", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM071"
+			dependencies: ["CM070"]
+			title: "A类/R类粪化湿件"
+			x: 2.0d
+			y: 12.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"• R类湿件 = 湿件熔炉熔炼",
+				"→ 批量粪化可得 RS(精致存储)系列处理器",
+				"• A类湿件 = 湿件MEK富集仓富集",
+				"→ 批量粪化可得 AE2系列处理器",
+				" ",
+				"所有处理器都会带(污染)标记。"
+			]
+			tasks: [{
+				id: "CMT071"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecalized_wet_component_r" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0711", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0712", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0713", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0714", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM072"
+			dependencies: ["CM070"]
+			title: "压缩粪件"
+			x: 4.0d
+			y: 12.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"粪件升级链：",
+				"湿件(LV1) → 干件(LV2) → 富集件(LV3) → 压缩件(LV4)",
+				" ",
+				"每级都有不洁/干净两种形态。",
+				"压缩粪件是最顶级的粪化材料。"
+			]
+			tasks: [{
+				id: "CMT072"
+				type: "item"
+				item: { count: 1, id: "poopsky:fecalized_compressed_component" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0721", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0722", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0723", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0724", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+		{
+			id: "CM080"
+			title: "龙尘苍蝇"
+			x: 0.0d
+			y: 14.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"龙尘苍蝇(自定义物品)：",
+				"在苍蝇桶中生产龙尘(draconium_dust)！",
+				" ",
+				"这是「龙之研究」路线的核心苍蝇，",
+				"对应你之前说的"龙之研究龙尘蜜蜂"。"
+			]
+			tasks: [{
+				id: "CMT080"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly_dragon_dust" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0801", type: "item", item: "poopsky:coin_dragon", count: 1 },
+				{ id: "rCM0802", type: "item", item: "poopsky:coin_dragon", count: 2 },
+				{ id: "rCM0803", type: "item", item: "poopsky:coin_dragon", count: 3 },
+				{ id: "rCM0804", type: "item", item: "poopsky:coin_dragon", count: 5 }
+			]
+		},
+		{
+			id: "CM081"
+			dependencies: ["CM080"]
+			title: "觉醒龙苍蝇"
+			x: 2.0d
+			y: 14.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"觉醒龙苍蝇(自定义物品)：",
+				"在苍蝇桶中生产觉醒龙尘(awakened_draconium_dust)！",
+				" ",
+				"龙之研究路线的终极苍蝇。"
+			]
+			tasks: [{
+				id: "CMT081"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly_awakened_dragon" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0811", type: "item", item: "poopsky:coin_dragon", count: 1 },
+				{ id: "rCM0812", type: "item", item: "poopsky:coin_dragon", count: 2 },
+				{ id: "rCM0813", type: "item", item: "poopsky:coin_dragon", count: 3 },
+				{ id: "rCM0814", type: "item", item: "poopsky:coin_dragon", count: 5 }
+			]
+		},
+		{
+			id: "CM082"
+			dependencies: ["CM080"]
+			title: "矿物与宝石苍蝇"
+			x: 4.0d
+			y: 14.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"自定义苍蝇大家族(苍蝇桶产出)：",
+				"• 矿物：铝/铱/镍/铂/银(粗矿)",
+				"• 宝石：红宝石/蓝宝石/橄榄石/朱砂",
+				"• 盐/硫磺",
+				"• 硅岩/充能赛特斯/福鲁伊克斯",
+				"• 数据水晶/数据晶粉/过载水晶",
+				" ",
+				"获取任意一种即可完成本任务。"
+			]
+			tasks: [{
+				id: "CMT082"
+				type: "item"
+				item: { count: 1, id: "poopsky:fly_aluminum" }
+			}]
+			random_reward: true
+			rewards: [
+				{ id: "rCM0821", type: "item", item: "poopsky:coin_tech", count: 1 },
+				{ id: "rCM0822", type: "item", item: "poopsky:coin_tech", count: 2 },
+				{ id: "rCM0823", type: "item", item: "poopsky:coin_tech", count: 3 },
+				{ id: "rCM0824", type: "item", item: "poopsky:coin_tech", count: 5 }
+			]
+		},
+	]
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "data_energistics"
+    }
+  ],
+  "type": "poopsky:breeding_chest",
+  "chance": 0.15,
+  "parent1": "certus",
+  "parent2": "ender",
+  "result": "data_crystal"
+}

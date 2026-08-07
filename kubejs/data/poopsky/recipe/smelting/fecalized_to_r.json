@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "poopsky:fecalized_wet_component"
+  },
+  "result": {
+    "id": "poopsky:fecalized_wet_component_r"
+  },
+  "experience": 0.3,
+  "cookingtime": 200
+}

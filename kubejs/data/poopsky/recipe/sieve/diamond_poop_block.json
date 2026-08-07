@@ -1,0 +1,23 @@
+{
+  "type": "poopsky:sieve",
+  "input": {
+    "item": "poopsky:diamond_poop_block"
+  },
+  "outputs": [
+    {
+      "chance": 1.0,
+      "item": {
+        "count": 1,
+        "id": "minecraft:diamond"
+      }
+    },
+    {
+      "chance": 0.5,
+      "item": {
+        "count": 1,
+        "id": "minecraft:diamond"
+      }
+    }
+  ],
+  "processingTime": 300
+}
